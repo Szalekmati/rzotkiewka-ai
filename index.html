@@ -559,7 +559,7 @@ button:disabled{opacity:.55;cursor:wait}
       <div class="real-metric"><strong id="live-upcoming">—</strong><span>Przyszłych meczów</span></div>
     </div>
     <p id="live-status" class="status-real" role="status" aria-live="polite">Łączenie ze źródłem meczów…</p>
-    <div class="match-search"><label for="live-search">Znajdź drużynę<input id="live-search" type="search" placeholder="Wpisz nazwę drużyny…" maxlength="90" autocomplete="off"></label><button type="button" id="live-clear-team-filters" class="watch-button" aria-label="Pokaż wszystkie drużyny w wybranej lidze i sezonie">↺ Pokaż wszystkie drużyny</button></div>
+    <div class="match-search"><label for="live-search">Znajdź drużynę<input id="live-search" type="search" placeholder="Np. Bayern, Dortmund…" maxlength="90" autocomplete="off"></label><button type="button" id="live-clear-team-filters" class="watch-button" aria-label="Pokaż wszystkie drużyny w wybranej lidze i sezonie">↺ Pokaż wszystkie drużyny</button></div>
     <p id="live-favorites-note" class="live-favorites-note" role="status" aria-live="polite">Dotknij ☆ przy drużynie, aby ją zapamiętać na tym urządzeniu. Filtr działa w wybranej lidze i sezonie.</p>
     <p id="live-filter-count" class="watch-note" role="status"></p>
     <div id="live-list" class="real-grid" aria-live="polite"><div class="empty">Pobieranie terminarza…</div></div>
@@ -1056,7 +1056,7 @@ Wyniki: results.json, predictions_comparison.json, RAPORT.md. Pełne parametry k
   let watched=new Set(), onlyWatched=false, liveLimit=16;
   try{const saved=JSON.parse(localStorage.getItem(watchKey)||'[]');if(Array.isArray(saved))watched=new Set(saved.filter(x=>typeof x==='string').slice(0,2000));}catch{}
   const searchText=value=>String(value).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ł/g,'l').replace(/Ł/g,'L').toLowerCase().trim();
-  function matchesQuery(home,away,query){return searchText(home+' '+away).includes(searchText(query));}
+  function matchesQuery(home,away,query){const tokens=value=>searchText(value).replace(/[^\p{L}\p{N}]+/gu,' ').trim();const hay=tokens(home+' '+away);return tokens(query).split(/\s+/).filter(Boolean).every(token=>hay.includes(token));}
   function toggleWatch(id){
     if(watched.has(id))watched.delete(id);else watched.add(id);
     try{localStorage.setItem(watchKey,JSON.stringify([...watched]));$('watch-storage-note').textContent='Obserwowane prognozy zapisują się w tej przeglądarce na tym urządzeniu.';}
