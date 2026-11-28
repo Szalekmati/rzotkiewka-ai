@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>RZOTKIEWKA AI — plan przychodów</title>
+<style> *{box-sizing:border-box}body{margin:0;background:#0a0e13;color:#f4f8f8;font:16px system-ui,sans-serif}main{max-width:760px;margin:auto;padding:28px}h1{font-size:clamp(28px,6vw,48px);letter-spacing:-.04em}p{line-height:1.55;color:#b9c6cf}section{border:1px solid #293743;border-radius:20px;padding:24px;background:#131a22;margin:20px 0}label{display:block;margin:16px 0 6px}input{width:100%;padding:12px;border:1px solid #51676e;background:#19232d;color:white;border-radius:8px;font:inherit}output{display:block;color:#a6f475;font-size:32px;font-weight:800;margin:8px 0 16px}a{color:#a6f475}small{color:#b9c6cf}</style></head>
+<body><main><a href="../index.html">← RZOTKIEWKA AI</a><h1>🫜 Plan przychodów</h1><p>Symulacja biznesowa. Nie jest to rzeczywisty przychód, oferta zakupu ani prognoza liczby klientów.</p>
+<section><label for="clients">Liczba płacących klientów</label><input id="clients" type="number" min="0" max="1000000" step="1" value="100">
+<label for="price">Cena miesięczna brutto (PLN)</label><input id="price" type="number" min="0" max="10000" step="0.01" value="19.99">
+<label for="cost">Miesięczne koszty (PLN)</label><input id="cost" type="number" min="0" max="10000000" step="0.01" value="0">
+<p>Przychód brutto miesięcznie</p><output id="gross" aria-live="polite">—</output><p>Przychód minus wpisane koszty</p><output id="balance" aria-live="polite">—</output>
+<small>Nie jest to zysk netto: nie uwzględnia automatycznie VAT, podatków, prowizji, zwrotów ani rezygnacji klientów.</small></section>
+<p>Płatności Premium pozostają nieaktywne. Strona działa lokalnie, bez przesyłania danych i bez zapisywania wartości.</p></main>
+<script>
+"use strict";
+const ids=["clients","price","cost"], fields=ids.map(id=>document.getElementById(id));
+const money=new Intl.NumberFormat("pl-PL",{style:"currency",currency:"PLN"});
+function calculate(){
+const valid=fields.every(f=>f.value!==""&&f.validity.valid&&Number.isFinite(f.valueAsNumber));
+const [n,p,c]=fields.map(f=>f.valueAsNumber);
+const gross=valid?Math.round(p*100)*n:NaN;
+document.getElementById("gross").textContent=valid?money.format(gross/100):"Nieprawidłowe dane";
+document.getElementById("balance").textContent=valid?money.format((gross-Math.round(c*100))/100):"—";
+}
+fields.forEach(f=>f.addEventListener("input",calculate));calculate();
+</script></body></html>
