@@ -44,3 +44,18 @@ h1{font-size:clamp(34px,5vw,62px)}
 body{padding-bottom:calc(82px + env(safe-area-inset-bottom))}
 }
 @media(min-width:721px) and (max-width:760px){.nav{display:none}}
+
+/* Analytics center: existing metrics and tables, no synthetic figures */
+.model-metric,.archive-metric,.rank-metric,.audit-kpis div,.lab-metrics div{background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:clamp(12px,2vw,20px);min-width:0}
+.model-metric strong,.archive-metric strong,.rank-metric strong,.audit-kpis strong,.lab-metrics strong{color:var(--accent);font-variant-numeric:tabular-nums;letter-spacing:-.035em;font-size:clamp(20px,3vw,32px)}
+.model-metric span,.archive-metric span,.rank-metric span,.audit-kpis span,.lab-metrics span{display:block;color:var(--muted);font-size:12px;line-height:1.45;overflow-wrap:anywhere}
+.audit-panel{background:var(--surface);border-color:var(--line)}
+.audit-table-wrap{border-color:var(--line)}
+.audit-table thead th{background:var(--surface2);color:var(--ink)}
+.audit-table td,.audit-table th,.model-table td,.model-table th{border-bottom-color:var(--line)}
+.audit-table tbody tr:nth-child(even),.model-table tbody tr:nth-child(even){background:#ffffff04}
+.audit-table .hit{color:var(--accent)}.audit-table .miss{color:var(--red)}
+.audit-filters select,.audit-download{min-height:44px}
+.hero-board-chart-heading{color:var(--muted)}
+.hero-board-chart-heading span:last-child{color:var(--accent)}
+@media(max-width:540px){.model-metrics,.archive-metrics,.rank-metrics,.audit-kpis,.lab-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
