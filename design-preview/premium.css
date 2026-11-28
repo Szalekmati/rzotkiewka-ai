@@ -1,0 +1,16 @@
+/* Premium dashboard preview — presentation only */
+:root{--bg:#080f19;--surface:#111e2c;--surface2:#1a293a;--line:#2b3c4d;--ink:#f4f8fc;--muted:#a9bacb;--accent:#8eea9b;--accent2:#caffd0;--red:#ff858b;--radius:16px}
+body{background:radial-gradient(ellipse at top right,#142b29 0,transparent 45%),var(--bg)}
+.shell{width:min(1280px,calc(100% - 32px))}
+.header{background:#080f19f5}
+.brand-emoji{background:#263b32;border-color:#416b50}
+.hero{padding-block:36px 28px;gap:24px}
+h1{font-size:clamp(34px,5vw,62px)}
+.visual{min-height:230px;border-radius:20px}
+.metrics{margin-bottom:36px;gap:12px}
+.metric,.tip,.real-card,.info{box-shadow:0 6px 20px #0002;border-radius:var(--radius)}
+.metric .value{color:var(--accent)}
+.tip,.real-card{border-color:var(--line)}
+.primary,.secondary,.filter{min-height:44px}
+@media(max-width:760px){.hero{padding-block:24px}.visual{min-height:170px}.metrics{margin-bottom:28px}.shell{width:calc(100% - 24px)}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
