@@ -1750,12 +1750,16 @@ Wyniki: results.json, predictions_comparison.json, RAPORT.md. Pełne parametry k
     card.append(head,make('h3','',`${m.home} – ${m.away}`),favoriteRow);
     if(complete)card.append(make('div','real-score',`${m.score[0]} : ${m.score[1]}`));
     else card.append(make('p','rationale',m.time<Date.now()?'Brak potwierdzonego wyniku w źródle.':'Spotkanie zaplanowane — wynik nie jest jeszcze znany.'));
-    card.append(renderForecast(m),buildPassport(m));
+    card.append(renderForecast(m));
+    const details=make('details','one-match-details');
+    details.append(make('summary','','Szczegóły analizy i forma drużyn'));
+    details.append(buildPassport(m));
     const grid=make('div','form-grid');
     renderForm(grid,m.home,recentForm(m.homeId,m.time));
     renderForm(grid,m.away,recentForm(m.awayId,m.time));
-    card.append(grid);
-    card.append(make('div','real-foot','Statystyki z zakończonych spotkań przed tym meczem, tylko bieżący wybrany sezon. Nie stanowią prognozy ani rekomendacji zakładu.'));
+    details.append(grid);
+    details.append(make('div','real-foot','Statystyki z zakończonych spotkań przed tym meczem, tylko bieżący wybrany sezon. Nie stanowią prognozy ani rekomendacji zakładu.'));
+    card.append(details);
     return card;
   }
 
