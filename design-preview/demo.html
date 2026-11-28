@@ -1,0 +1,82 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RZOTKIEWKA — podgląd motywu</title><style> *{box-sizing:border-box}body{margin:0;color:var(--ink);font:16px/1.5 system-ui;background:var(--bg)}.shell{margin:auto}.header{padding:16px;border-bottom:1px solid var(--line)}.app-nav a{color:inherit;text-decoration:none;padding:10px}.real-card{margin:16px 0}.prob-row{display:grid;align-items:center}.prob-fill{height:100%}.rank-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.rank-metric strong{display:block}.league-quick-nav{display:flex;flex-wrap:wrap}.league-quick-button{display:flex;align-items:center;justify-content:center;flex:1;padding:8px;font:inherit;border:1px solid}.hero-board-bar{display:flex;overflow:hidden}.hero-board-bar span{height:100%} /* Premium dashboard preview — presentation only */
+:root{--bg:#080f19;--surface:#111e2c;--surface2:#1a293a;--line:#2b3c4d;--ink:#f4f8fc;--muted:#a9bacb;--accent:#8eea9b;--accent2:#caffd0;--red:#ff858b;--radius:16px}
+body{background:radial-gradient(ellipse at top right,#142b29 0,transparent 45%),var(--bg)}
+.shell{width:min(1280px,calc(100% - 32px))}
+.header{background:#080f19f5}
+.brand-emoji{background:#263b32;border-color:#416b50}
+.hero{padding-block:36px 28px;gap:24px}
+h1{font-size:clamp(34px,5vw,62px)}
+.visual{min-height:230px;border-radius:20px}
+.metrics{margin-bottom:36px;gap:12px}
+.metric,.tip,.real-card,.info{box-shadow:0 6px 20px #0002;border-radius:var(--radius)}
+.metric .value{color:var(--accent)}
+.tip,.real-card{border-color:var(--line)}
+.primary,.secondary,.filter{min-height:44px}
+@media(max-width:760px){.hero{padding-block:24px}.visual{min-height:170px}.metrics{margin-bottom:28px}.shell{width:calc(100% - 24px)}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+/* Match Center: visual hierarchy without changing model data */
+.real-card,.rank-card{background:linear-gradient(155deg,var(--surface2),var(--surface) 72%);border:1px solid var(--line);padding:clamp(16px,2.4vw,25px)}
+.real-card h3{font-size:clamp(18px,2.2vw,24px);letter-spacing:-.025em}
+.prob-row{grid-template-columns:minmax(74px,104px) minmax(0,1fr) 52px;gap:10px;margin:9px 0;font-size:13px}
+.prob-track{height:12px;background:#293b4b;border-radius:6px}
+.prob-fill{background:linear-gradient(90deg,#429c70,#a0f4ad);border-radius:6px}
+.prob-row strong{color:var(--ink);font-weight:800}
+.prob-row .prob-label{color:var(--muted)}
+.model-heading{font-weight:800;line-height:1.4;margin-bottom:12px}
+.forecast-note{line-height:1.6;color:var(--muted);overflow-wrap:anywhere}
+.real-toolbar select,.field-select select{min-height:44px}
+.rank-probs,.archive-probs,.daily-probs{font-variant-numeric:tabular-nums;line-height:1.6}
+@media(max-width:390px){.prob-row{grid-template-columns:74px minmax(0,1fr) 46px;gap:6px;font-size:12px}.prob-track{height:10px}}
+
+/* Navigation: retain existing links and aria-current routing */
+.app-nav{display:flex;gap:8px;align-items:stretch;overflow-x:auto;padding:12px 0;scrollbar-width:thin}
+.app-nav a,.nav a{min-height:44px;display:flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;border:1px solid transparent;border-radius:12px}
+.app-nav a{flex:1;background:var(--surface);border-color:var(--line)}
+.app-nav a[aria-current="page"],.nav a[aria-current="page"]{background:var(--accent);color:#10251c;border-color:var(--accent);box-shadow:none}
+.app-nav a:focus-visible,.mobile-nav a:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+@media(max-width:720px){
+.app-nav{display:none}
+.mobile-nav{background:#101b28f7;border-top:1px solid var(--line);gap:3px;padding:8px 5px calc(8px + env(safe-area-inset-bottom))}
+.mobile-nav a{flex:1;min-width:0;min-height:48px;border-radius:10px;font-size:clamp(10px,2.7vw,12px);white-space:nowrap}
+.mobile-nav a[aria-current="page"]{background:#254436;color:#caffd0}
+.mobile-nav a[aria-current="page"] span{color:var(--accent)}
+body{padding-bottom:calc(82px + env(safe-area-inset-bottom))}
+}
+@media(min-width:721px) and (max-width:760px){.nav{display:none}}
+
+/* Analytics center: existing metrics and tables, no synthetic figures */
+.model-metric,.archive-metric,.rank-metric,.audit-kpis div,.lab-metrics div{background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:clamp(12px,2vw,20px);min-width:0}
+.model-metric strong,.archive-metric strong,.rank-metric strong,.audit-kpis strong,.lab-metrics strong{color:var(--accent);font-variant-numeric:tabular-nums;letter-spacing:-.035em;font-size:clamp(20px,3vw,32px)}
+.model-metric span,.archive-metric span,.rank-metric span,.audit-kpis span,.lab-metrics span{display:block;color:var(--muted);font-size:12px;line-height:1.45;overflow-wrap:anywhere}
+.audit-panel{background:var(--surface);border-color:var(--line)}
+.audit-table-wrap{border-color:var(--line)}
+.audit-table thead th{background:var(--surface2);color:var(--ink)}
+.audit-table td,.audit-table th,.model-table td,.model-table th{border-bottom-color:var(--line)}
+.audit-table tbody tr:nth-child(even),.model-table tbody tr:nth-child(even){background:#ffffff04}
+.audit-table .hit{color:var(--accent)}.audit-table .miss{color:var(--red)}
+.audit-filters select,.audit-download{min-height:44px}
+.hero-board-chart-heading{color:var(--muted)}
+.hero-board-chart-heading span:last-child{color:var(--accent)}
+@media(max-width:540px){.model-metrics,.archive-metrics,.rank-metrics,.audit-kpis,.lab-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
+
+/* League identity: local text labels, no external artwork or requests */
+.league-quick-nav{gap:10px}
+.league-quick-button{background:var(--surface2);border-color:var(--line);border-radius:12px;min-height:48px;color:var(--ink)}
+.league-quick-button[data-quick-league="bl1"]::before,.league-quick-button[data-quick-league="bl2"]::before,.league-quick-button[data-quick-league="bl3"]::before{content:"";display:inline-block;width:17px;height:12px;flex-shrink:0;border-radius:2px;background:linear-gradient(to bottom,#161616 0 33.333%,#d72332 33.333% 66.666%,#ffcf45 66.666%);border:1px solid #ffffff24}
+.league-quick-button[aria-pressed="true"]{background:#254436;border-color:var(--accent);color:var(--accent2)}
+@media(max-width:540px){.league-quick-button{flex:1 1 30%;min-width:0;gap:4px;padding:8px 4px;white-space:normal;line-height:1.3}}
+
+/* Chart presentation: preserve measured proportions and accessible labels */
+.hero-board-chart{margin-top:12px;padding:14px;background:var(--surface2);border:1px solid var(--line);border-radius:14px}
+.hero-board-chart-heading{font-size:12px;line-height:1.5;flex-wrap:wrap}
+.hero-board-bar{height:16px;margin:12px 0;background:#293b4b;border-radius:8px}
+#hero-bar-hits{background:#8eea9b}
+#hero-bar-misses{background:#ff858b}
+#hero-archive-note{color:var(--muted);font-size:12px;line-height:1.5}
+#lab-comparison caption{text-align:left;padding:14px;color:var(--ink);font-weight:750;background:var(--surface)}
+#lab-comparison td:not(:first-child){font-variant-numeric:tabular-nums}
+.window-card{background:var(--surface2);border-color:var(--line);border-radius:14px}
+.window-card h4{color:var(--accent)}
+@media(max-width:540px){.hero-board-chart{padding:10px}.hero-board-chart-heading{font-size:11px}}
+</style></head><body><header class="header"><div class="shell"><strong>🫜 RZOTKIEWKA AI · PREMIUM</strong></div></header><main class="shell"><p>Podgląd demonstracyjny motywu — nie jest to działająca usługa ani prawdziwe prognozy.</p><nav class="app-nav" aria-label="Sekcje"><a href="#mecze" aria-current="page">Mecze</a><a href="#statystyki">Statystyki</a></nav><h1 id="mecze">Centrum meczowe</h1><div class="league-quick-nav"><button class="league-quick-button" data-quick-league="bl1" aria-pressed="true" disabled>Bundesliga</button><button class="league-quick-button" data-quick-league="bl2" disabled>2. Bundesliga</button><button class="league-quick-button" data-quick-league="bl3" disabled>3. Liga</button></div><article class="real-card"><small>DEMO · Bundesliga</small><h3>Drużyna A — Drużyna B</h3><div class="prob-row"><span class="prob-label">1</span><div class="prob-track"><div class="prob-fill" style="width:58%"></div></div><strong>58%</strong></div><div class="prob-row"><span class="prob-label">X</span><div class="prob-track"><div class="prob-fill" style="width:24%"></div></div><strong>24%</strong></div><div class="prob-row"><span class="prob-label">2</span><div class="prob-track"><div class="prob-fill" style="width:18%"></div></div><strong>18%</strong></div></article><h2 id="statystyki">Centrum statystyk</h2><div class="rank-metrics"><div class="rank-metric"><strong>—</strong><span>Trafność</span></div><div class="rank-metric"><strong>—</strong><span>Rozliczone</span></div><div class="rank-metric"><strong>—</strong><span>Brier</span></div><div class="rank-metric"><strong>—</strong><span>Log loss</span></div></div><div class="hero-board-chart"><div class="hero-board-chart-heading">Przykładowy podział wyników <span>60 / 40</span></div><div class="hero-board-bar"><span id="hero-bar-hits" style="width:60%"></span><span id="hero-bar-misses" style="width:40%"></span></div><p>Wyłącznie dane demonstracyjne.</p></div></main></body></html>
