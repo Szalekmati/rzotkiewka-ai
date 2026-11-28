@@ -66,3 +66,16 @@ body{padding-bottom:calc(82px + env(safe-area-inset-bottom))}
 .league-quick-button[data-quick-league="bl1"]::before,.league-quick-button[data-quick-league="bl2"]::before,.league-quick-button[data-quick-league="bl3"]::before{content:"";display:inline-block;width:17px;height:12px;flex-shrink:0;border-radius:2px;background:linear-gradient(to bottom,#161616 0 33.333%,#d72332 33.333% 66.666%,#ffcf45 66.666%);border:1px solid #ffffff24}
 .league-quick-button[aria-pressed="true"]{background:#254436;border-color:var(--accent);color:var(--accent2)}
 @media(max-width:540px){.league-quick-button{flex:1 1 30%;min-width:0;gap:4px;padding:8px 4px;white-space:normal;line-height:1.3}}
+
+/* Chart presentation: preserve measured proportions and accessible labels */
+.hero-board-chart{margin-top:12px;padding:14px;background:var(--surface2);border:1px solid var(--line);border-radius:14px}
+.hero-board-chart-heading{font-size:12px;line-height:1.5;flex-wrap:wrap}
+.hero-board-bar{height:16px;margin:12px 0;background:#293b4b;border-radius:8px}
+#hero-bar-hits{background:#8eea9b}
+#hero-bar-misses{background:#ff858b}
+#hero-archive-note{color:var(--muted);font-size:12px;line-height:1.5}
+#lab-comparison caption{text-align:left;padding:14px;color:var(--ink);font-weight:750;background:var(--surface)}
+#lab-comparison td:not(:first-child){font-variant-numeric:tabular-nums}
+.window-card{background:var(--surface2);border-color:var(--line);border-radius:14px}
+.window-card h4{color:var(--accent)}
+@media(max-width:540px){.hero-board-chart{padding:10px}.hero-board-chart-heading{font-size:11px}}
