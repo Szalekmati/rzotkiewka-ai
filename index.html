@@ -735,7 +735,7 @@ Wyniki: results.json, predictions_comparison.json, RAPORT.md. Pełne parametry k
           <select id="rank-league"><option value="all">Wszystkie ligi</option><option value="bl1">Bundesliga</option><option value="bl2">2. Bundesliga</option><option value="bl3">3. Liga</option></select>
         </label>
         <label class="field-select" for="rank-state">Stan meczu
-          <select id="rank-state"><option value="all" selected>Wszystkie prognozy</option><option value="upcoming">Przed meczem</option><option value="graded">Rozliczone</option><option value="awaiting">Oczekują na wynik</option></select>
+          <select id="rank-state"><option value="all" selected>Wszystkie prognozy</option><option value="upcoming">Przed meczem</option><option value="graded">Rozliczone</option><option value="hit">Trafione</option><option value="miss">Nietrafione</option><option value="awaiting">Oczekują na wynik</option></select>
         </label>
         <label class="field-select" for="rank-order">Sortuj
           <select id="rank-order"><option value="newest" selected>Najnowsze najpierw</option><option value="confidence">Szansa lidera ↓</option><option value="kickoff">Termin meczu ↑</option></select>
@@ -1553,6 +1553,7 @@ Wyniki: results.json, predictions_comparison.json, RAPORT.md. Pełne parametry k
       if(league!=='all'&&r.snapshot.league!==league)return false;
       if(status==='all')return true;
       if(status==='graded')return scored(r);
+      if(status==='hit'||status==='miss')return scored(r)&&((leaderOf(r).outcome===r.settlement.outcome)===(status==='hit'));
       if(status==='upcoming')return !scored(r)&&new Date(r.snapshot.kickoff).getTime()>now;
       return !scored(r)&&new Date(r.snapshot.kickoff).getTime()<=now;
     }).sort((a,b)=>{
@@ -1593,7 +1594,7 @@ Wyniki: results.json, predictions_comparison.json, RAPORT.md. Pełne parametry k
       card.append(leader,make('p','rank-probs',`Pełny rozkład: 1 ${formattedPercent(p['1'])} · X ${formattedPercent(p.X)} · 2 ${formattedPercent(p['2'])}`));
       if(isGraded){
         const hit=lead.outcome===r.settlement.outcome;
-        card.append(make('p','rank-result',`Wynik ${r.settlement.score.join(':')} · ${hit?'TRAFIONY':'NIETRAFIONY'} lider 1X2`));
+        card.append(make('p','rank-result '+(hit?'one-result-hit':'one-result-miss'),`Wynik ${r.settlement.score.join(':')} · ${hit?'TRAFIONY':'NIETRAFIONY'} lider 1X2`));
       }
       card.append(make('p','rank-caption',`Zapisano: ${new Date(s.created_at).toLocaleString('pl-PL')} · SHA-256 ${r.snapshot_sha256.slice(0,14)}…`));
       const watch=make('button','watch-button',watched.has(r.id)?'★ Obserwujesz':'☆ Obserwuj prognozę');
