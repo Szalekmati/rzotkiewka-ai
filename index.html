@@ -533,6 +533,8 @@ button:disabled{opacity:.55;cursor:wait}
       </label>
       <div class="real-tabs" role="group" aria-label="Widok terminarza">
         <button type="button" class="filter" data-live-tab="next" aria-pressed="true">Nadchodzące</button>
+        <button type="button" class="filter" data-live-tab="today" aria-pressed="false">Dzisiaj</button>
+        <button type="button" class="filter" data-live-tab="tomorrow" aria-pressed="false">Jutro</button>
         <button type="button" class="filter" data-live-tab="done" aria-pressed="false">Wyniki</button>
       </div>
       <button type="button" id="refresh-live" class="filter live-refresh">↻ Odśwież dane</button>
@@ -1935,9 +1937,18 @@ Wyniki: results.json, predictions_comparison.json, RAPORT.md. Pełne parametry k
     $('live-upcoming').textContent=String(state.matches.filter(m=>!m.score && m.time>Date.now()).length);
     const target=$('live-list');target.replaceChildren();
     const query=$('live-search').value;
+    const dayFormat=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Warsaw',year:'numeric',month:'2-digit',day:'2-digit'});
+    const dayKey=value=>dayFormat.format(new Date(value));
+    const today=dayKey(Date.now());
+    // Advance the Warsaw calendar date rather than adding 24 hours across DST.
+    const parts=dayFormat.formatToParts(new Date()).filter(p=>p.type!=='literal');
+    const dateParts=Object.fromEntries(parts.map(p=>[p.type,Number(p.value)]));
+    const tomorrow=dayKey(Date.UTC(dateParts.year,dateParts.month-1,dateParts.day+1,12));
     const candidates=(state.tab==='done'
       ?completed.sort((a,b)=>b.time-a.time)
-      :state.matches.filter(m=>!m.score && m.time>Date.now()-3*60*60*1000).sort((a,b)=>a.time-b.time))
+      :state.tab==='today'||state.tab==='tomorrow'
+        ?state.matches.filter(m=>dayKey(m.time)===(state.tab==='today'?today:tomorrow)).sort((a,b)=>a.time-b.time)
+        :state.matches.filter(m=>!m.score && m.time>Date.now()-3*60*60*1000).sort((a,b)=>a.time-b.time))
       .filter(m=>matchesQuery(m.home,m.away,query))
       .filter(m=>!onlyFavoriteTeams||favoriteMatch(m));
     const games=candidates.slice(0,liveLimit);
