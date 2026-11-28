@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-28T16:53:51Z",
+  "updated_at": "2026-11-28T23:41:38Z",
   "forecasts": [
     {
       "id": "bl2-2026-83678",
@@ -2930,10 +2930,13 @@
       },
       "snapshot_sha256": "f0e9247bf57ef0824ba0fcd549084c7abf32e8732a18cded1408313baadeb400",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          2,
+          1
+        ],
+        "outcome": "1",
+        "graded_at": "2026-11-28T23:41:38Z"
       }
     },
     {
@@ -2987,10 +2990,13 @@
       },
       "snapshot_sha256": "ea595b2e8dc01b2a3db2f08548e21b9de3df8d1ec0d4930040999d7d635d96d8",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          0,
+          0
+        ],
+        "outcome": "X",
+        "graded_at": "2026-11-28T23:41:38Z"
       }
     },
     {
@@ -3044,10 +3050,13 @@
       },
       "snapshot_sha256": "9a3c03a7fca1b52fc826ef8e069eb7728bee4a937dd6317b56b785c9db708800",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          5,
+          0
+        ],
+        "outcome": "1",
+        "graded_at": "2026-11-28T23:41:38Z"
       }
     },
     {
@@ -3101,10 +3110,13 @@
       },
       "snapshot_sha256": "ea9f9311e2da822d7460623338bf5ff788e8e7d6958571c0c5debc25d34338fb",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          8,
+          1
+        ],
+        "outcome": "1",
+        "graded_at": "2026-11-28T23:41:38Z"
       }
     },
     {
@@ -3158,10 +3170,13 @@
       },
       "snapshot_sha256": "37c5a43f41f5670aea8c2720b6a1cdf4e6c9c323cb1a7fe7306fdd76279a0d99",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          1,
+          2
+        ],
+        "outcome": "2",
+        "graded_at": "2026-11-28T23:41:38Z"
       }
     },
     {
@@ -3215,10 +3230,13 @@
       },
       "snapshot_sha256": "39b3540dde53886a0192b7cf19177757b06c2ee5613f9927547c3c3d98a52d35",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          2,
+          2
+        ],
+        "outcome": "X",
+        "graded_at": "2026-11-28T23:41:38Z"
       }
     },
     {
@@ -3272,10 +3290,13 @@
       },
       "snapshot_sha256": "9405165492dd2db9a338a8f9ecb4835d7aa82ce4f9fbf2f5522919a6bc2aeeb3",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          0,
+          1
+        ],
+        "outcome": "2",
+        "graded_at": "2026-11-28T23:41:38Z"
       }
     },
     {
@@ -5323,6 +5344,63 @@
         ]
       },
       "snapshot_sha256": "7d010950fdac32e521ee859bcd85d3f18918253c562b7e62c7ce64843a158f50",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl3-2026-84896",
+      "snapshot": {
+        "match_id": 84896,
+        "league": "bl3",
+        "season": 2026,
+        "home": "Alemannia Aachen",
+        "away": "TSV Havelse",
+        "kickoff": "2026-12-06T18:30:00Z",
+        "created_at": "2026-11-28T23:41:38Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.676046,
+          "X": 0.179966,
+          "2": 0.143988
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 147,
+          "draws": 30,
+          "raw_draw_probability": 0.184771,
+          "draw_odds_log_shift": -0.032222
+        },
+        "expected_home_goals": 2.277,
+        "expected_away_goals": 0.951,
+        "league_matches_used": 147,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          84893,
+          84878,
+          84866,
+          84858,
+          84852,
+          84844,
+          84829,
+          84817
+        ],
+        "away_match_ids": [
+          84888,
+          84883,
+          84868,
+          84862,
+          84853,
+          84841,
+          84834,
+          84819
+        ]
+      },
+      "snapshot_sha256": "5e1b443fb6cd35635a42b2316e142c5f1c47c9f6baae6257713398eaf6ae43eb",
       "settlement": {
         "state": "pending",
         "score": null,
