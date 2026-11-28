@@ -59,3 +59,10 @@ body{padding-bottom:calc(82px + env(safe-area-inset-bottom))}
 .hero-board-chart-heading{color:var(--muted)}
 .hero-board-chart-heading span:last-child{color:var(--accent)}
 @media(max-width:540px){.model-metrics,.archive-metrics,.rank-metrics,.audit-kpis,.lab-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
+
+/* League identity: local text labels, no external artwork or requests */
+.league-quick-nav{gap:10px}
+.league-quick-button{background:var(--surface2);border-color:var(--line);border-radius:12px;min-height:48px;color:var(--ink)}
+.league-quick-button[data-quick-league="bl1"]::before,.league-quick-button[data-quick-league="bl2"]::before,.league-quick-button[data-quick-league="bl3"]::before{content:"";display:inline-block;width:17px;height:12px;flex-shrink:0;border-radius:2px;background:linear-gradient(to bottom,#161616 0 33.333%,#d72332 33.333% 66.666%,#ffcf45 66.666%);border:1px solid #ffffff24}
+.league-quick-button[aria-pressed="true"]{background:#254436;border-color:var(--accent);color:var(--accent2)}
+@media(max-width:540px){.league-quick-button{flex:1 1 30%;min-width:0;gap:4px;padding:8px 4px;white-space:normal;line-height:1.3}}
