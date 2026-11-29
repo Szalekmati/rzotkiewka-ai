@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#071119">
-  <meta name="description" content="🫜 RZOTKIEWKA 2.0 — publiczny ranking prognoz 1X2, zweryfikowane archiwum, wyniki i analiza. Brak gwarancji wygranej.">
-  <title>🫜 RZOTKIEWKA 2.0 — Futbol, prognozy i wyniki 1X2</title>
+  <meta name="theme-color" content="#101a17">
+  <meta name="description" content="🫜 RZOTKIEWKA — publiczny ranking prognoz 1X2, zweryfikowane archiwum, wyniki i analiza. Brak gwarancji wygranej.">
+  <title>🫜 RZOTKIEWKA — Mecze, prognozy i wyniki 1X2</title>
   <style>
     :root{color-scheme:dark;--bg:#0a0e13;--surface:#131a22;--surface2:#19232d;--line:#293743;--ink:#f4f8f8;--muted:#a2b1bc;--accent:#a6f475;--accent2:#dfffc8;--red:#ff858b;--gold:#f4c77f;--radius:18px}
     *{box-sizing:border-box}
@@ -486,42 +486,80 @@ button:disabled{opacity:.55;cursor:wait}
     }
     @media(max-width:360px){.mobile-nav a{font-size:11px}.mobile-nav span{font-size:17px}}
 
+/* Public RZOTKIEWKA skin. Data sources and navigation stay in index.html. */
+:root {
+  --bg:#121917; --surface:#1c2622; --surface2:#23322b; --line:#354740;
+  --ink:#eaf1ed; --muted:#b5c6bb; --accent:#9ee6b6; --accent2:#c8f5d5;
+  --red:#ff9da6; --gold:#f1c578; --radius:14px;
+}
+html { scroll-padding-top:85px; }
+body { background:var(--bg); font-family:system-ui,-apple-system,"Segoe UI",sans-serif; }
+.header { background:#101a17; border-bottom:2px solid #2c8153; backdrop-filter:none; }
+.head-inner { min-height:68px; }
+.brand-emoji { width:51px; height:51px; font-size:31px; background:#20332a; border-color:#4a6254; }
+.brand-name { letter-spacing:.035em; }
+.brand-caption { color:#adc6b6; }
+#demo-banner { background:#17231e; color:var(--muted); border-color:var(--line); }
+main.shell { padding-top:clamp(12px,2.6vw,27px); }
+#live-title { font-size:clamp(30px,5vw,48px); letter-spacing:-.045em; line-height:1.05; }
+#live-title + p { color:var(--muted); font-size:1rem; }
+.real-intro, #mecze .real-note { color:var(--muted); }
+.quick-lab { border-color:#456452; background:#1b3125; }
+.nav a[aria-current="page"],.app-nav a[aria-current="page"],.mobile-nav a[aria-current="page"] {
+  background:#274636; color:#c8f5d5; box-shadow:inset 0 -2px #86cea0;
+}
+.real-card,.rank-card,.archive-panel,.rank-shell,.real-metric,.archive-metric,.model-metric {
+  background:var(--surface); border-color:var(--line); box-shadow:none;
+}
+.real-card,.rank-card { border-top:2px solid #559873; }
+.real-card h3,.rank-card h3 { overflow-wrap:anywhere; }
+.real-card:hover,.rank-card:hover { border-color:#72b68d; }
+.real-card:focus-within,.rank-card:focus-within { border-color:var(--accent); }
+.live-toolbar { background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:12px; }
+.filter,.field-select select { color:var(--ink); border-color:var(--line); }
+.filter[aria-pressed="true"],.league-quick-button[aria-pressed="true"] {
+  background:#294c3a; color:#d1f6dc; border-color:#5a9470;
+}
+.rank-card .badge,.real-card .badge { font-size:.8rem; }
+.compact-hero { margin-top:18px; padding:12px 0 26px; }
+.compact-hero .hero-story,.compact-hero .hero-board {
+  background:#1b2c24; border-color:var(--line); min-height:0; border-radius:14px; box-shadow:none;
+}
+.compact-hero h1 { font-size:clamp(25px,3.6vw,46px); }
+.compact-hero h1 span { color:var(--accent); background:none; -webkit-text-fill-color:currentColor; }
+.hero-board-version { color:#c4f6d0; background:#213f30; border-color:#50735d; }
+.premium-section { background:#183629; border-color:#54886b; }
+.public-source { color:var(--accent); text-decoration:underline; text-underline-offset:3px; }
+.footer { background:#17221f; }
+@media(min-width:721px) {
+  main.shell>.app-nav { display:none; }
+}
+@media(max-width:720px) {
+  .head-inner { min-height:58px; }
+  .brand-emoji { width:44px; height:44px; font-size:27px; border-radius:11px; }
+  main.shell>.app-nav { display:none; }
+  .mobile-nav { background:#192922; border-top-color:#4f7861; }
+  .mobile-nav a { min-height:53px; }
+  .live-toolbar { padding:9px; }
+  .real-card,.rank-card { min-width:0; }
+}
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+}
 </style>
 </head>
 <body>
 <header class="header">
   <div class="shell head-inner">
-    <a class="brand" href="#start" aria-label="RZOTKIEWKA — strona główna"><span class="brand-emoji" aria-hidden="true">🫜</span><span><span class="brand-name">RZOTKIEWKA</span><span class="brand-caption">SPORTS LAB · 2.0</span></span></a>
+    <a class="brand" href="#start" aria-label="RZOTKIEWKA — strona główna"><span class="brand-emoji" aria-hidden="true">🫜</span><span><span class="brand-name">RZOTKIEWKA</span><span class="brand-caption">ANALITYKA PIŁKARSKA</span></span></a>
     <nav class="nav" aria-label="Nawigacja"><a data-page-link href="#mecze"><span aria-hidden="true">⚽</span> Mecze</a><a data-page-link href="#ranking"><span aria-hidden="true">🔓</span> Darmowe</a><a data-page-link href="#sporty"><span aria-hidden="true">◈</span> Sporty</a><a data-page-link href="#raport"><span aria-hidden="true">▤</span> Raport</a><a data-page-link href="#wiecej"><span aria-hidden="true">☰</span> Więcej</a></nav>
   </div>
 </header>
-<div id="demo-banner" class="banner" role="status">WERSJA 2.0 · Mecze, prognozy i przejrzysty status LAB</div>
+<div id="demo-banner" class="banner" role="status">Mecze, archiwum prognoz i publiczne badania LAB</div>
 <main class="shell" id="start"><nav class="app-nav" aria-label="Zakładki aplikacji"><a data-page-link href="#mecze"><span aria-hidden="true">⚽</span> Mecze</a><a data-page-link href="#ranking"><span aria-hidden="true">🔓</span> Darmowe</a><a data-page-link href="#sporty"><span aria-hidden="true">◈</span> Sporty</a><a data-page-link href="#raport"><span aria-hidden="true">▤</span> Raport</a><a data-page-link href="#wiecej"><span aria-hidden="true">☰</span> Więcej</a></nav>
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="hero-story">
-      <div class="hero-topline"><span class="hero-led" aria-hidden="true"></span><span>RZOTKIEWKA 2.0</span><span class="hero-topline-divider" aria-hidden="true"></span><span>FOOTBALL INTELLIGENCE</span></div>
-      <div class="kicker">⚽ MECZE · DANE · TRANSPARENTNE PROGNOZY</div>
-      <h1 id="hero-title">Nie zgaduj.<br><span>Analizuj grę.</span></h1>
-      <p class="lead">Prawdziwe terminarze, prawdopodobieństwa 1/X/2 i historia prognoz zapisana <strong>przed pierwszym gwizdkiem</strong>. Pokazujemy trafienia i pomyłki — bez obietnic pewnych wygranych.</p>
-      <div class="actions"><a class="primary" href="#ranking">Odkryj darmowe prognozy <span aria-hidden="true">↗</span></a><a class="secondary" href="#raport">Sprawdź wyniki <span aria-hidden="true">→</span></a></div>
-      <div class="hero-trust" aria-label="Zasady RZOTKIEWKI"><span><b>01</b> Zapis przed meczem</span><span><b>02</b> Jawne rezultaty</span><span><b>03</b> Weryfikacja SHA-256</span></div>
-    </div>
-    <div class="visual hero-board" aria-label="Wyniki z publicznego archiwum prognoz">
-      <div class="hero-board-top"><span class="hero-board-brand"><span aria-hidden="true">🫜</span> RZOTKIEWKA / DATA HUB</span><span class="hero-board-version">2.0</span></div>
-      <div class="hero-board-heading"><span class="hero-board-eyebrow">PUBLICZNE ARCHIWUM / 1-X-2</span><h2>Każda prognoza.<br><em>Cała historia.</em></h2><p>Wyniki z istniejącego, zweryfikowanego archiwum. Bez ukrywania nietrafionych.</p></div>
-      <div class="hero-board-metrics" aria-label="Statystyki archiwum">
-        <div><strong id="hero-archive-total">—</strong><span>opublikowane</span></div>
-        <div><strong id="hero-archive-graded">—</strong><span>rozliczone</span></div>
-        <div><strong id="hero-archive-hits">—</strong><span>trafione 1X2</span></div>
-        <div><strong id="hero-archive-misses">—</strong><span>nietrafione</span></div>
-      </div>
-      <div class="hero-board-chart"><div class="hero-board-chart-heading"><span>Podział rozliczonych prognoz</span><span id="hero-archive-ratio">—</span></div><div class="hero-board-bar" aria-hidden="true"><span id="hero-bar-hits"></span><span id="hero-bar-misses"></span></div><p id="hero-archive-note" role="status" aria-live="polite">Sprawdzanie archiwum i podpisów danych…</p></div>
-      <div class="hero-board-bottom"><span class="hero-board-pulse" aria-hidden="true"></span><span>Źródło: publiczne zapisy przedmeczowe</span><a href="#ranking">Otwórz archiwum ↗</a></div>
-    </div>
-  </section>
   <section id="mecze" class="real-section" aria-labelledby="live-title">
+    <div class="section-top"><div><h2 id="live-title">Centrum meczowe</h2><p class="section-sub">Terminarze, wyniki i forma drużyn z niezależnej bazy danych.</p></div></div>
     <aside class="quick-lab" aria-label="Przejdź do testu przedmeczowego"><div><strong>🧪 Test przedmeczowy LAB</strong><p>Sprawdź zapisane prognozy i najbliższe okna zapisu.</p></div><a class="secondary" href="#lab">Otwórz LAB →</a></aside>
-    <div class="section-top"><div><h2 id="live-title">Mecze, prognozy i wyniki 1X2</h2><p class="section-sub">Terminarze, wyniki i forma drużyn z niezależnej bazy danych.</p></div></div>
     <p class="real-intro">Niemiecka 1., 2. i 3. liga. Wyniki pochodzą z OpenLigaDB. Model 1.3 uwzględnia formę z 8 ostatnich spotkań, osobno mecze u siebie i na wyjeździe oraz średnią bramek gospodarzy i gości w lidze. Jest eksperymentalny, niekalibrowany i nie jest kursem ani rekomendacją zakładu.</p>
     <div class="live-toolbar">
       <label class="field-select" for="live-league">Rozgrywki
@@ -892,8 +930,31 @@ Wyniki: results.json, predictions_comparison.json, RAPORT.md. Pełne parametry k
 <p id="sport-count" class="watch-note" role="status" aria-live="polite"></p><div id="sport-list" class="competition-grid"></div>
 <p class="real-note">Planowane rozgrywki nie mają jeszcze terminarzy ani prognoz. Każda nowa dyscyplina wymaga własnych danych i osobnego sprawdzenia modelu.</p></section>
 <section hidden id="wiecej" aria-labelledby="more-title"><h2 id="more-title">Więcej narzędzi</h2><p class="section-sub">Wybierz ekran, którego potrzebujesz.</p>
-<div class="more-grid"><a href="#lab">🧪 Badania i wyniki silnika →</a><a href="#jakosc">📊 Jakość modelu →</a><a href="#jak-to-dziala">Jak działa RZOTKIEWKA →</a><a href="#premium">Premium · plan rozwoju →</a><a href="#typy">Przykłady DEMO →</a></div></section></main>
-<footer class="footer"><div class="shell"><strong>🫜 RZOTKIEWKA</strong><span>Serwis informacyjny dla osób pełnoletnich (18+). Zakłady bukmacherskie wiążą się z ryzykiem straty pieniędzy. Nie ma gwarantowanych wygranych. Nie graj za pieniądze, na których stratę nie możesz sobie pozwolić.</span><span>Dane meczowe: <a href="https://www.openligadb.de/" target="_blank" rel="noopener noreferrer">OpenLigaDB</a>, licencja <a href="https://www.openligadb.de/lizenz" target="_blank" rel="noopener noreferrer">ODbL 1.0</a>. Źródło społecznościowe — terminy i wyniki mogą być niepełne lub opóźnione. Wykorzystanie nazw i znaków klubów nie oznacza ich poparcia dla serwisu.</span><span id="footer-year"></span></div></footer>
+<div class="more-grid"><a href="#lab">🧪 Badania i wyniki silnika →</a><a href="#jakosc">📊 Jakość modelu →</a><a href="#jak-to-dziala">Jak działa RZOTKIEWKA →</a><a href="#premium">Premium · plan rozwoju →</a><a href="#typy">Przykłady DEMO →</a></div></section>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-story">
+      <div class="hero-topline"><span class="hero-led" aria-hidden="true"></span><span>RZOTKIEWKA</span><span class="hero-topline-divider" aria-hidden="true"></span><span>FOOTBALL INTELLIGENCE</span></div>
+      <div class="kicker">⚽ MECZE · DANE · TRANSPARENTNE PROGNOZY</div>
+      <h1 id="hero-title">Nie zgaduj.<br><span>Analizuj grę.</span></h1>
+      <p class="lead">Prawdziwe terminarze, prawdopodobieństwa 1/X/2 i historia prognoz zapisana <strong>przed pierwszym gwizdkiem</strong>. Pokazujemy trafienia i pomyłki — bez obietnic pewnych wygranych.</p>
+      <div class="actions"><a class="primary" href="#ranking">Odkryj darmowe prognozy <span aria-hidden="true">↗</span></a><a class="secondary" href="#raport">Sprawdź wyniki <span aria-hidden="true">→</span></a></div>
+      <div class="hero-trust" aria-label="Zasady RZOTKIEWKI"><span><b>01</b> Zapis przed meczem</span><span><b>02</b> Jawne rezultaty</span><span><b>03</b> Weryfikacja SHA-256</span></div>
+    </div>
+    <div class="visual hero-board" aria-label="Wyniki z publicznego archiwum prognoz">
+      <div class="hero-board-top"><span class="hero-board-brand"><span aria-hidden="true">🫜</span> RZOTKIEWKA / DATA HUB</span><span class="hero-board-version">Archiwum</span></div>
+      <div class="hero-board-heading"><span class="hero-board-eyebrow">PUBLICZNE ARCHIWUM / 1-X-2</span><h2>Każda prognoza.<br><em>Cała historia.</em></h2><p>Wyniki z istniejącego, zweryfikowanego archiwum. Bez ukrywania nietrafionych.</p></div>
+      <div class="hero-board-metrics" aria-label="Statystyki archiwum">
+        <div><strong id="hero-archive-total">—</strong><span>opublikowane</span></div>
+        <div><strong id="hero-archive-graded">—</strong><span>rozliczone</span></div>
+        <div><strong id="hero-archive-hits">—</strong><span>trafione 1X2</span></div>
+        <div><strong id="hero-archive-misses">—</strong><span>nietrafione</span></div>
+      </div>
+      <div class="hero-board-chart"><div class="hero-board-chart-heading"><span>Podział rozliczonych prognoz</span><span id="hero-archive-ratio">—</span></div><div class="hero-board-bar" aria-hidden="true"><span id="hero-bar-hits"></span><span id="hero-bar-misses"></span></div><p id="hero-archive-note" role="status" aria-live="polite">Sprawdzanie archiwum i podpisów danych…</p></div>
+      <div class="hero-board-bottom"><span class="hero-board-pulse" aria-hidden="true"></span><span>Źródło: publiczne zapisy przedmeczowe</span><a href="#ranking">Otwórz archiwum ↗</a></div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="shell"><strong>🫜 RZOTKIEWKA</strong><a href="https://www.openligadb.de/en/license" class="public-source">Terminarze i wyniki: OpenLigaDB · ODbL 1.0</a><span>Serwis informacyjny dla osób pełnoletnich (18+). Zakłady bukmacherskie wiążą się z ryzykiem straty pieniędzy. Nie ma gwarantowanych wygranych. Nie graj za pieniądze, na których stratę nie możesz sobie pozwolić.</span><span>Dane meczowe: <a href="https://www.openligadb.de/" target="_blank" rel="noopener noreferrer">OpenLigaDB</a>, licencja <a href="https://www.openligadb.de/lizenz" target="_blank" rel="noopener noreferrer">ODbL 1.0</a>. Źródło społecznościowe — terminy i wyniki mogą być niepełne lub opóźnione. Wykorzystanie nazw i znaków klubów nie oznacza ich poparcia dla serwisu.</span><span id="footer-year"></span></div></footer>
 <script>
 (() => {
   'use strict';
@@ -988,7 +1049,7 @@ Wyniki: results.json, predictions_comparison.json, RAPORT.md. Pełne parametry k
     render();
   }));
   $('reload').addEventListener('click',loadTips);
-  $('footer-year').textContent = '© ' + new Date().getFullYear() + ' RZOTKIEWKA · wersja 2.0';
+  $('footer-year').textContent = '© ' + new Date().getFullYear() + ' RZOTKIEWKA · wygląd 4.8';
   loadTips();
 })();
 </script>
@@ -2655,7 +2716,7 @@ function route(){
  if(selected)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
  });
  const changed=current!==next;current=next;
- if(changed){document.title='🫜 RZOTKIEWKA 2.0 · '+({mecze:'Mecze',ranking:'Prognozy',sporty:'Sporty',raport:'Raport',lab:'Test LAB',wiecej:'Więcej',jakosc:'Jakość modelu',premium:'Premium','jak-to-dziala':'Jak to działa',typy:'Przykłady DEMO'}[next]||'Sport');window.scrollTo({top:positions.get(next)||0,behavior:'instant'});const title=$(next)?.querySelector('h2');if(title){title.tabIndex=-1;title.focus({preventScroll:true});}}
+ if(changed){document.title='🫜 RZOTKIEWKA · '+({mecze:'Mecze',ranking:'Prognozy',sporty:'Sporty',raport:'Raport',lab:'Test LAB',wiecej:'Więcej',jakosc:'Jakość modelu',premium:'Premium','jak-to-dziala':'Jak to działa',typy:'Przykłady DEMO'}[next]||'Sport');window.scrollTo({top:positions.get(next)||0,behavior:'instant'});const title=$(next)?.querySelector('h2');if(title){title.tabIndex=-1;title.focus({preventScroll:true});}}
 }
 window.addEventListener('hashchange',route);
 document.querySelectorAll('[data-page-link]').forEach(a=>a.addEventListener('click',()=>{if(location.hash===a.hash)window.scrollTo({top:0,behavior:'smooth'});}));
