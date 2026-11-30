@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T16:56:54Z",
+  "updated_at": "2026-11-30T00:17:19Z",
   "forecasts": [
     {
       "id": "bl2-2026-83678",
@@ -3590,10 +3590,13 @@
       },
       "snapshot_sha256": "b75eb4fc8ee94dbb16cd769c7d8a3ac19ba834cccb005e16803c911402eb0ca8",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          2,
+          2
+        ],
+        "outcome": "X",
+        "graded_at": "2026-11-30T00:17:19Z"
       }
     },
     {
@@ -3647,10 +3650,13 @@
       },
       "snapshot_sha256": "6f5e15ae7cee8e58bf873a8c5415c68a6155bd948746a37e42afd6f1e1baf641",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          1,
+          1
+        ],
+        "outcome": "X",
+        "graded_at": "2026-11-30T00:17:19Z"
       }
     },
     {
@@ -3704,10 +3710,13 @@
       },
       "snapshot_sha256": "926ed9d8073b0a4d959f5ac7e0ac10c99ba5ba91813e532dd8cf87e1b845314b",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          0,
+          4
+        ],
+        "outcome": "2",
+        "graded_at": "2026-11-30T00:17:19Z"
       }
     },
     {
@@ -3761,10 +3770,13 @@
       },
       "snapshot_sha256": "c7260c9a9af53e33fbe25a56e3f4223ca05ee5bf2a2735f1e8e256b23733b97d",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          1,
+          2
+        ],
+        "outcome": "2",
+        "graded_at": "2026-11-30T00:17:19Z"
       }
     },
     {
@@ -3818,10 +3830,13 @@
       },
       "snapshot_sha256": "2babaaa23b39796c7a16190d5b62135ea1a737e5b5da8ee1aac912971c55732e",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          1,
+          1
+        ],
+        "outcome": "X",
+        "graded_at": "2026-11-30T00:17:19Z"
       }
     },
     {
