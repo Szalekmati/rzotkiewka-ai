@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03T18:10:43Z",
+  "updated_at": "2026-12-04T09:41:23Z",
   "forecasts": [
     {
       "id": "bl2-2026-83678",
@@ -5599,6 +5599,63 @@
         ]
       },
       "snapshot_sha256": "8d9d4c2d28d2f144738003d69eda123d9581cc2170bfad56d882aa938394e8ab",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl1-2026-83269",
+      "snapshot": {
+        "match_id": 83269,
+        "league": "bl1",
+        "season": 2026,
+        "home": "Hamburger SV",
+        "away": "FC Schalke 04",
+        "kickoff": "2026-12-11T19:30:00Z",
+        "created_at": "2026-12-04T09:41:23Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.667541,
+          "X": 0.20467,
+          "2": 0.127789
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 99,
+          "draws": 23,
+          "raw_draw_probability": 0.194565,
+          "draw_odds_log_shift": 0.063257
+        },
+        "expected_home_goals": 2.091,
+        "expected_away_goals": 0.786,
+        "league_matches_used": 99,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83251,
+          83243,
+          83234,
+          83221,
+          83218,
+          83206,
+          83194,
+          83188
+        ],
+        "away_match_ids": [
+          83254,
+          83244,
+          83231,
+          83226,
+          83217,
+          83208,
+          83195,
+          83190
+        ]
+      },
+      "snapshot_sha256": "2b559b37048ace585b225275ce681871e4240f9dda9a43673221f4fac04abb41",
       "settlement": {
         "state": "pending",
         "score": null,
