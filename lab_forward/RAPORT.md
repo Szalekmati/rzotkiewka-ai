@@ -1,6 +1,6 @@
 # RZOTKIEWKA — test przedmeczowy 2.1 / 2.2 LAB
 
-Ostatnia obserwacja UTC: 2026-12-04T09:41:52.240859Z
+Ostatnia obserwacja UTC: 2026-12-04T11:18:26.645026Z
 
 Prognozy: 162–168 godzin przed meczem. Pierwszy zapis jest niezmienny.
 Ten protokół różni się od retrospektywnego testu dokładnie 168 h przed meczem.
@@ -29,6 +29,9 @@ Wyniki nie mierzą ROI. Mała próba nie rozstrzyga przewagi modelu.
 
 ## Błędy pobierania
 
+bl1: <urlopen error timed out>
+bl2: <urlopen error timed out>
+bl3: <urlopen error timed out>
 
 ## Pominięte w bieżącym uruchomieniu
 
