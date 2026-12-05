@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T02:27:19Z",
+  "updated_at": "2026-12-05T13:21:26Z",
   "forecasts": [
     {
       "id": "bl2-2026-83678",
@@ -6523,6 +6523,234 @@
         ]
       },
       "snapshot_sha256": "d4141be2ba712c97e318bcb756e26b26746d9c394f371c099d7f5c5ef71d234a",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl2-2026-83744",
+      "snapshot": {
+        "match_id": 83744,
+        "league": "bl2",
+        "season": 2026,
+        "home": "VfL Bochum",
+        "away": "1. FC Heidenheim 1846",
+        "kickoff": "2026-12-13T12:30:00Z",
+        "created_at": "2026-12-05T13:21:26Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.546391,
+          "X": 0.234673,
+          "2": 0.218936
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 119,
+          "draws": 32,
+          "raw_draw_probability": 0.224198,
+          "draw_odds_log_shift": 0.059256
+        },
+        "expected_home_goals": 1.883,
+        "expected_away_goals": 1.112,
+        "league_matches_used": 119,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83709,
+          83691,
+          83683,
+          83674,
+          83655,
+          83628,
+          83616,
+          83593
+        ],
+        "away_match_ids": [
+          83707,
+          83697,
+          83678,
+          83669,
+          83645,
+          83626,
+          83609,
+          83604
+        ]
+      },
+      "snapshot_sha256": "c1f5a09a85a84f440fed983bb655313306f59a95842095cb242b8e2718ce6564",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl2-2026-83750",
+      "snapshot": {
+        "match_id": 83750,
+        "league": "bl2",
+        "season": 2026,
+        "home": "SpVgg Greuther Fürth",
+        "away": "VfL Wolfsburg",
+        "kickoff": "2026-12-13T12:30:00Z",
+        "created_at": "2026-12-05T13:21:26Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.429764,
+          "X": 0.287034,
+          "2": 0.283202
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 119,
+          "draws": 32,
+          "raw_draw_probability": 0.275062,
+          "draw_odds_log_shift": 0.059256
+        },
+        "expected_home_goals": 1.335,
+        "expected_away_goals": 1.028,
+        "league_matches_used": 119,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83719,
+          83694,
+          83684,
+          83673,
+          83661,
+          83639,
+          83613,
+          83606
+        ],
+        "away_match_ids": [
+          83717,
+          83689,
+          83681,
+          83663,
+          83655,
+          83626,
+          83615,
+          83591
+        ]
+      },
+      "snapshot_sha256": "16c809d7b17e39ace20bbd4b7bf6ea7c31903e780539487ea9464bcb63833473",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl2-2026-83751",
+      "snapshot": {
+        "match_id": 83751,
+        "league": "bl2",
+        "season": 2026,
+        "home": "VfL Osnabrück",
+        "away": "FC St. Pauli",
+        "kickoff": "2026-12-13T12:30:00Z",
+        "created_at": "2026-12-05T13:21:26Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.460414,
+          "X": 0.29305,
+          "2": 0.246536
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 119,
+          "draws": 32,
+          "raw_draw_probability": 0.280926,
+          "draw_odds_log_shift": 0.059256
+        },
+        "expected_home_goals": 1.327,
+        "expected_away_goals": 0.89,
+        "league_matches_used": 119,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83742,
+          83722,
+          83702,
+          83688,
+          83663,
+          83661,
+          83635,
+          83622
+        ],
+        "away_match_ids": [
+          83710,
+          83691,
+          83686,
+          83664,
+          83648,
+          83627,
+          83608,
+          83607
+        ]
+      },
+      "snapshot_sha256": "25960d236b67c10231706dcb4006c8039c6bb1d5bc584d23c4de1cdbbabcfbe7",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl3-2026-84914",
+      "snapshot": {
+        "match_id": 84914,
+        "league": "bl3",
+        "season": 2026,
+        "home": "SG Sonnenhof Großaspach",
+        "away": "Alemannia Aachen",
+        "kickoff": "2026-12-13T12:30:00Z",
+        "created_at": "2026-12-05T13:21:26Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.317942,
+          "X": 0.244546,
+          "2": 0.437512
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 151,
+          "draws": 32,
+          "raw_draw_probability": 0.247873,
+          "draw_odds_log_shift": -0.017927
+        },
+        "expected_home_goals": 1.292,
+        "expected_away_goals": 1.557,
+        "league_matches_used": 151,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          84894,
+          84876,
+          84867,
+          84864,
+          84849,
+          84842,
+          84831,
+          84822
+        ],
+        "away_match_ids": [
+          84893,
+          84878,
+          84866,
+          84858,
+          84852,
+          84844,
+          84829,
+          84817
+        ]
+      },
+      "snapshot_sha256": "11733943a81b5ee82a1a0ca2122255219787437ec327e387909cf904adf8e2fc",
       "settlement": {
         "state": "pending",
         "score": null,
