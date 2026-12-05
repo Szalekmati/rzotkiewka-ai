@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T13:21:26Z",
+  "updated_at": "2026-12-05T21:54:27Z",
   "forecasts": [
     {
       "id": "bl2-2026-83678",
@@ -4130,10 +4130,13 @@
       },
       "snapshot_sha256": "544ddd33a8a8bce9607695af704bf32079a3c190f320105011f85d77a94f719e",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          3,
+          2
+        ],
+        "outcome": "1",
+        "graded_at": "2026-12-05T21:54:27Z"
       }
     },
     {
@@ -4187,10 +4190,13 @@
       },
       "snapshot_sha256": "d1b46f95950853eeb2e99779864eea40118590373b153ec2c935028556d5429b",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          1,
+          3
+        ],
+        "outcome": "2",
+        "graded_at": "2026-12-05T21:54:27Z"
       }
     },
     {
@@ -4244,10 +4250,13 @@
       },
       "snapshot_sha256": "d316df4fdaa4a6838086ee2fc1a458c6e59082d539d88c8727c97fe4b1a08c47",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          0,
+          1
+        ],
+        "outcome": "2",
+        "graded_at": "2026-12-05T21:54:27Z"
       }
     },
     {
@@ -4301,10 +4310,13 @@
       },
       "snapshot_sha256": "0cd1080877f157a68980ec8aa374552223cc207aaeb0f72a76f4e2b47816ee19",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          2,
+          1
+        ],
+        "outcome": "1",
+        "graded_at": "2026-12-05T21:54:27Z"
       }
     },
     {
@@ -4358,10 +4370,13 @@
       },
       "snapshot_sha256": "de9a2cea7eb5f73e7d59cee05413358973399f309e868970ba7cdc0115d119f5",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          0,
+          4
+        ],
+        "outcome": "2",
+        "graded_at": "2026-12-05T21:54:27Z"
       }
     },
     {
@@ -4415,10 +4430,13 @@
       },
       "snapshot_sha256": "c4f9c88dd75ed0ac8fa648711fc67dbf8ae71854dacdd9019bd60a6425323400",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          1,
+          2
+        ],
+        "outcome": "2",
+        "graded_at": "2026-12-05T21:54:27Z"
       }
     },
     {
@@ -4472,10 +4490,13 @@
       },
       "snapshot_sha256": "4f253ae324d79c47db8ac340d08feaa8cfa0af1e270c0740d2ed460044f02550",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          0,
+          1
+        ],
+        "outcome": "2",
+        "graded_at": "2026-12-05T21:54:27Z"
       }
     },
     {
@@ -4529,10 +4550,13 @@
       },
       "snapshot_sha256": "58874599699b79388e88b66c2dfbd564bdda797046c5ff3753cd2a3e0d0f0ea3",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          1,
+          4
+        ],
+        "outcome": "2",
+        "graded_at": "2026-12-05T21:54:27Z"
       }
     },
     {
@@ -4586,10 +4610,13 @@
       },
       "snapshot_sha256": "d165abcba823f62c87f1a34c64e905c98adf88e76952f942481811d6ee0ec5a2",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          1,
+          3
+        ],
+        "outcome": "2",
+        "graded_at": "2026-12-05T21:54:27Z"
       }
     },
     {
@@ -4643,10 +4670,13 @@
       },
       "snapshot_sha256": "049cfe42c904edf97bdfb19cc95c2181103bf309a62958172293a3c4d96bd841",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          3,
+          1
+        ],
+        "outcome": "1",
+        "graded_at": "2026-12-05T21:54:27Z"
       }
     },
     {
@@ -4700,10 +4730,13 @@
       },
       "snapshot_sha256": "15fcb435ffc5a7859d5c2082b8ac3c48829e97537847f836ec57fe8864b58d6b",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          1,
+          1
+        ],
+        "outcome": "X",
+        "graded_at": "2026-12-05T21:54:27Z"
       }
     },
     {
@@ -4757,10 +4790,13 @@
       },
       "snapshot_sha256": "31a6c0ea595295965594c852a8745b57fe3d851728fc86cc25f2125931d8954a",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          2,
+          0
+        ],
+        "outcome": "1",
+        "graded_at": "2026-12-05T21:54:27Z"
       }
     },
     {
@@ -4814,10 +4850,13 @@
       },
       "snapshot_sha256": "1f82cef2f73010dba3555b95a4dd8f610e1b18f63fedeaf46c60ebd93102d57a",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          1,
+          2
+        ],
+        "outcome": "2",
+        "graded_at": "2026-12-05T21:54:27Z"
       }
     },
     {
@@ -4871,10 +4910,13 @@
       },
       "snapshot_sha256": "8c3a63b0372a7d62c4b4e6c8c034119aa9ca64d768ea37bd072397abe5181348",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          0,
+          0
+        ],
+        "outcome": "X",
+        "graded_at": "2026-12-05T21:54:27Z"
       }
     },
     {
@@ -4928,10 +4970,13 @@
       },
       "snapshot_sha256": "c4829ea9eab89112702146e36cc9b674bfabe74c5d17359e17ce7251ff298a39",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          2,
+          1
+        ],
+        "outcome": "1",
+        "graded_at": "2026-12-05T21:54:27Z"
       }
     },
     {
@@ -6751,6 +6796,291 @@
         ]
       },
       "snapshot_sha256": "11733943a81b5ee82a1a0ca2122255219787437ec327e387909cf904adf8e2fc",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl1-2026-83267",
+      "snapshot": {
+        "match_id": 83267,
+        "league": "bl1",
+        "season": 2026,
+        "home": "1. FSV Mainz 05",
+        "away": "SC Freiburg",
+        "kickoff": "2026-12-13T14:30:00Z",
+        "created_at": "2026-12-05T21:54:27Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.38937,
+          "X": 0.242033,
+          "2": 0.368597
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 106,
+          "draws": 24,
+          "raw_draw_probability": 0.23318,
+          "draw_odds_log_shift": 0.048878
+        },
+        "expected_home_goals": 1.637,
+        "expected_away_goals": 1.588,
+        "league_matches_used": 106,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83256,
+          83250,
+          83240,
+          83233,
+          83227,
+          83216,
+          83208,
+          83197
+        ],
+        "away_match_ids": [
+          83258,
+          83249,
+          83245,
+          83232,
+          83222,
+          83214,
+          83202,
+          83195
+        ]
+      },
+      "snapshot_sha256": "b0e8261c3631d0a30c4d7dc4403740ccbb215f4842d6cbe3fd1ea61789829be4",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl3-2026-84911",
+      "snapshot": {
+        "match_id": 84911,
+        "league": "bl3",
+        "season": 2026,
+        "home": "FC Ingolstadt 04",
+        "away": "Fortuna Köln",
+        "kickoff": "2026-12-13T15:30:00Z",
+        "created_at": "2026-12-05T21:54:27Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.59209,
+          "X": 0.215528,
+          "2": 0.192382
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 157,
+          "draws": 33,
+          "raw_draw_probability": 0.219923,
+          "draw_odds_log_shift": -0.025805
+        },
+        "expected_home_goals": 1.91,
+        "expected_away_goals": 0.989,
+        "league_matches_used": 157,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          84897,
+          84892,
+          84880,
+          84871,
+          84862,
+          84851,
+          84837,
+          84830
+        ],
+        "away_match_ids": [
+          84901,
+          84891,
+          84884,
+          84869,
+          84863,
+          84846,
+          84840,
+          84827
+        ]
+      },
+      "snapshot_sha256": "52e82329cd13884067b06d29950a6d36a39600ab4820a898b3110efb614da25d",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl1-2026-83266",
+      "snapshot": {
+        "match_id": 83266,
+        "league": "bl1",
+        "season": 2026,
+        "home": "TSG Hoffenheim",
+        "away": "FC Bayern München",
+        "kickoff": "2026-12-13T16:30:00Z",
+        "created_at": "2026-12-05T21:54:27Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.32304,
+          "X": 0.249745,
+          "2": 0.427215
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 106,
+          "draws": 24,
+          "raw_draw_probability": 0.240699,
+          "draw_odds_log_shift": 0.048878
+        },
+        "expected_home_goals": 1.384,
+        "expected_away_goals": 1.625,
+        "league_matches_used": 106,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83258,
+          83248,
+          83239,
+          83231,
+          83225,
+          83213,
+          83205,
+          83194
+        ],
+        "away_match_ids": [
+          83255,
+          83251,
+          83237,
+          83233,
+          83219,
+          83214,
+          83201,
+          83196
+        ]
+      },
+      "snapshot_sha256": "6232286ac909624827a5ba9aba9e0826103dcac6d771528236b720cfcb6a4e43",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl1-2026-83271",
+      "snapshot": {
+        "match_id": 83271,
+        "league": "bl1",
+        "season": 2026,
+        "home": "SV Werder Bremen",
+        "away": "Bayer 04 Leverkusen",
+        "kickoff": "2026-12-13T18:30:00Z",
+        "created_at": "2026-12-05T21:54:27Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.537384,
+          "X": 0.209488,
+          "2": 0.253128
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 106,
+          "draws": 24,
+          "raw_draw_probability": 0.201509,
+          "draw_odds_log_shift": 0.048878
+        },
+        "expected_home_goals": 2.244,
+        "expected_away_goals": 1.508,
+        "league_matches_used": 106,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83259,
+          83253,
+          83243,
+          83230,
+          83225,
+          83216,
+          83207,
+          83192
+        ],
+        "away_match_ids": [
+          83257,
+          83246,
+          83238,
+          83235,
+          83220,
+          83213,
+          83202,
+          83197
+        ]
+      },
+      "snapshot_sha256": "745fdc4ef014b4bb0f198f7ac3863a14ceaf7857328ab1b62f6a1d5edeaf4406",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl3-2026-84907",
+      "snapshot": {
+        "match_id": 84907,
+        "league": "bl3",
+        "season": 2026,
+        "home": "Hansa Rostock",
+        "away": "SC Verl",
+        "kickoff": "2026-12-13T18:30:00Z",
+        "created_at": "2026-12-05T21:54:27Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.562176,
+          "X": 0.245082,
+          "2": 0.192742
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 157,
+          "draws": 33,
+          "raw_draw_probability": 0.249888,
+          "draw_odds_log_shift": -0.025805
+        },
+        "expected_home_goals": 1.6,
+        "expected_away_goals": 0.82,
+        "league_matches_used": 157,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          84901,
+          84888,
+          84877,
+          84867,
+          84860,
+          84848,
+          84844,
+          84825
+        ],
+        "away_match_ids": [
+          84897,
+          84886,
+          84875,
+          84872,
+          84859,
+          84845,
+          84839,
+          84828
+        ]
+      },
+      "snapshot_sha256": "11ea14a0429ff4de441014acc7f56d9bb10f859405411fd62e80f534e782f5e6",
       "settlement": {
         "state": "pending",
         "score": null,
