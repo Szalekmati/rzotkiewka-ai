@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T19:04:14Z",
+  "updated_at": "2026-12-05T02:27:19Z",
   "forecasts": [
     {
       "id": "bl2-2026-83678",
@@ -3890,10 +3890,13 @@
       },
       "snapshot_sha256": "e9d80ab293835e9da9d11c5844ea5aacf910d99c6c9b36efbdcdbc7a143498ce",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          0,
+          0
+        ],
+        "outcome": "X",
+        "graded_at": "2026-12-05T02:27:19Z"
       }
     },
     {
@@ -3947,10 +3950,13 @@
       },
       "snapshot_sha256": "a6ec071e605b3c2eb4f7fb03ca34155230a2cd0367859b59adb8f6cc77528623",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          2,
+          1
+        ],
+        "outcome": "1",
+        "graded_at": "2026-12-05T02:27:19Z"
       }
     },
     {
@@ -4004,10 +4010,13 @@
       },
       "snapshot_sha256": "49d41cdd6eee016f1c12cc73c9fd5897756489d9a0371fe99d2f05cbe089129b",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          3,
+          1
+        ],
+        "outcome": "1",
+        "graded_at": "2026-12-05T02:27:19Z"
       }
     },
     {
@@ -4061,10 +4070,13 @@
       },
       "snapshot_sha256": "13a575d3569ee146830f14a8b5dbf961d73b2db4505262425619eccec0ab94f2",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          1,
+          0
+        ],
+        "outcome": "1",
+        "graded_at": "2026-12-05T02:27:19Z"
       }
     },
     {
@@ -6454,6 +6466,63 @@
         ]
       },
       "snapshot_sha256": "83185ac9b1177e98fc29d6c1ffa1681501fa9592021046bcad56f2d28cab8ea5",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl2-2026-83745",
+      "snapshot": {
+        "match_id": 83745,
+        "league": "bl2",
+        "season": 2026,
+        "home": "Dynamo Dresden",
+        "away": "Energie Cottbus",
+        "kickoff": "2026-12-12T19:30:00Z",
+        "created_at": "2026-12-05T02:27:19Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.616734,
+          "X": 0.233579,
+          "2": 0.149687
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 119,
+          "draws": 32,
+          "raw_draw_probability": 0.223138,
+          "draw_odds_log_shift": 0.059256
+        },
+        "expected_home_goals": 1.819,
+        "expected_away_goals": 0.763,
+        "league_matches_used": 119,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83741,
+          83710,
+          83698,
+          83684,
+          83665,
+          83658,
+          83630,
+          83622
+        ],
+        "away_match_ids": [
+          83742,
+          83715,
+          83706,
+          83687,
+          83674,
+          83645,
+          83641,
+          83611
+        ]
+      },
+      "snapshot_sha256": "d4141be2ba712c97e318bcb756e26b26746d9c394f371c099d7f5c5ef71d234a",
       "settlement": {
         "state": "pending",
         "score": null,
