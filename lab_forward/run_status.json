@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "observed_at": "2026-12-05T21:54:51+00:00",
-  "event": "workflow_run",
-  "upstream_event": "schedule",
-  "upstream_run_id": "47573800041",
-  "run_id": "47573825467",
+  "observed_at": "2026-12-06T02:41:46+00:00",
+  "event": "schedule",
+  "upstream_event": null,
+  "upstream_run_id": null,
+  "run_id": "47599520483",
   "run_attempt": "1",
-  "source_commit": "8daed273deb05d8d22fe45f2443f323988988c31",
+  "source_commit": "871c22e9aa991c79597021462e877cffb289addc",
   "observation_outcome": "success",
   "planned_cron_utc": "37 * * * *"
 }
