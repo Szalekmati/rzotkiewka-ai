@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T21:53:45Z",
+  "updated_at": "2026-12-11T05:53:50Z",
   "forecasts": [
     {
       "id": "bl2-2026-83678",
@@ -7108,6 +7108,234 @@
         ]
       },
       "snapshot_sha256": "11ea14a0429ff4de441014acc7f56d9bb10f859405411fd62e80f534e782f5e6",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl2-2026-83760",
+      "snapshot": {
+        "match_id": 83760,
+        "league": "bl2",
+        "season": 2026,
+        "home": "1. FC Nürnberg",
+        "away": "VfL Osnabrück",
+        "kickoff": "2026-12-18T17:30:00Z",
+        "created_at": "2026-12-11T05:53:50Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.476422,
+          "X": 0.264288,
+          "2": 0.25929
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 126,
+          "draws": 33,
+          "raw_draw_probability": 0.255192,
+          "draw_odds_log_shift": 0.04731
+        },
+        "expected_home_goals": 1.537,
+        "expected_away_goals": 1.063,
+        "league_matches_used": 126,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83735,
+          83707,
+          83699,
+          83682,
+          83664,
+          83652,
+          83641,
+          83615
+        ],
+        "away_match_ids": [
+          83742,
+          83722,
+          83702,
+          83688,
+          83663,
+          83661,
+          83635,
+          83622
+        ]
+      },
+      "snapshot_sha256": "98bdf31fef9297b469cc732c7071970eb4de49c8268ad049a21c5f5db0591c7f",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl2-2026-83766",
+      "snapshot": {
+        "match_id": 83766,
+        "league": "bl2",
+        "season": 2026,
+        "home": "Energie Cottbus",
+        "away": "Holstein Kiel",
+        "kickoff": "2026-12-18T17:30:00Z",
+        "created_at": "2026-12-11T05:53:50Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.392175,
+          "X": 0.296404,
+          "2": 0.311421
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 126,
+          "draws": 33,
+          "raw_draw_probability": 0.286633,
+          "draw_odds_log_shift": 0.04731
+        },
+        "expected_home_goals": 1.204,
+        "expected_away_goals": 1.04,
+        "league_matches_used": 126,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83742,
+          83715,
+          83706,
+          83687,
+          83674,
+          83645,
+          83641,
+          83611
+        ],
+        "away_match_ids": [
+          83738,
+          83712,
+          83689,
+          83685,
+          83673,
+          83658,
+          83632,
+          83620
+        ]
+      },
+      "snapshot_sha256": "d47b17ac75bd304d7c32da4b1561359587675596ae6733118e6ced1911dbb7df",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl3-2026-84920",
+      "snapshot": {
+        "match_id": 84920,
+        "league": "bl3",
+        "season": 2026,
+        "home": "Viktoria Köln",
+        "away": "SV Waldhof Mannheim",
+        "kickoff": "2026-12-18T18:00:00Z",
+        "created_at": "2026-12-11T05:53:50Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.71863,
+          "X": 0.152146,
+          "2": 0.129224
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 160,
+          "draws": 34,
+          "raw_draw_probability": 0.154795,
+          "draw_odds_log_shift": -0.020391
+        },
+        "expected_home_goals": 2.755,
+        "expected_away_goals": 1.119,
+        "league_matches_used": 160,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          84903,
+          84891,
+          84883,
+          84870,
+          84855,
+          84845,
+          84836,
+          84831
+        ],
+        "away_match_ids": [
+          84895,
+          84890,
+          84878,
+          84869,
+          84861,
+          84850,
+          84843,
+          84830
+        ]
+      },
+      "snapshot_sha256": "a7ebcd65d5940aa5b548f453d69e9d343eee8de4cb9d889b7faf976ef88fea97",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl1-2026-83273",
+      "snapshot": {
+        "match_id": 83273,
+        "league": "bl1",
+        "season": 2026,
+        "home": "FC Bayern München",
+        "away": "SV Werder Bremen",
+        "kickoff": "2026-12-18T19:30:00Z",
+        "created_at": "2026-12-11T05:53:50Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.562607,
+          "X": 0.221064,
+          "2": 0.216329
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 108,
+          "draws": 24,
+          "raw_draw_probability": 0.213671,
+          "draw_odds_log_shift": 0.04346
+        },
+        "expected_home_goals": 2.02,
+        "expected_away_goals": 1.18,
+        "league_matches_used": 108,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83255,
+          83251,
+          83237,
+          83233,
+          83219,
+          83214,
+          83201,
+          83196
+        ],
+        "away_match_ids": [
+          83259,
+          83253,
+          83243,
+          83230,
+          83225,
+          83216,
+          83207,
+          83192
+        ]
+      },
+      "snapshot_sha256": "b529a08a690936c42b9b80e198b36474c90d499b03d268a6a8f31e215d201c9e",
       "settlement": {
         "state": "pending",
         "score": null,
