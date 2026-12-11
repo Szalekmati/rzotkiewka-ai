@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T05:53:50Z",
+  "updated_at": "2026-12-11T23:32:09Z",
   "forecasts": [
     {
       "id": "bl2-2026-83678",
@@ -5570,10 +5570,13 @@
       },
       "snapshot_sha256": "e18f4a49b51ea84d531c22af14eff4563838b0da4ae8ac1a8e8fdd9c5f137152",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          2,
+          2
+        ],
+        "outcome": "X",
+        "graded_at": "2026-12-11T23:32:09Z"
       }
     },
     {
@@ -5627,10 +5630,13 @@
       },
       "snapshot_sha256": "89d17614746c2172ab8653250f21cdfcc3cf42657fe18e5155206bec932a1bb6",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          1,
+          1
+        ],
+        "outcome": "X",
+        "graded_at": "2026-12-11T23:32:09Z"
       }
     },
     {
@@ -5684,10 +5690,13 @@
       },
       "snapshot_sha256": "8d9d4c2d28d2f144738003d69eda123d9581cc2170bfad56d882aa938394e8ab",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          1,
+          0
+        ],
+        "outcome": "1",
+        "graded_at": "2026-12-11T23:32:09Z"
       }
     },
     {
@@ -5741,10 +5750,13 @@
       },
       "snapshot_sha256": "2b559b37048ace585b225275ce681871e4240f9dda9a43673221f4fac04abb41",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          1,
+          3
+        ],
+        "outcome": "2",
+        "graded_at": "2026-12-11T23:32:09Z"
       }
     },
     {
@@ -7336,6 +7348,861 @@
         ]
       },
       "snapshot_sha256": "b529a08a690936c42b9b80e198b36474c90d499b03d268a6a8f31e215d201c9e",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl2-2026-83752",
+      "snapshot": {
+        "match_id": 83752,
+        "league": "bl2",
+        "season": 2026,
+        "home": "VfL Wolfsburg",
+        "away": "DSC Arminia Bielefeld",
+        "kickoff": "2026-12-19T12:00:00Z",
+        "created_at": "2026-12-11T23:32:09Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.449711,
+          "X": 0.281812,
+          "2": 0.268477
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 128,
+          "draws": 35,
+          "raw_draw_probability": 0.269012,
+          "draw_odds_log_shift": 0.06415
+        },
+        "expected_home_goals": 1.402,
+        "expected_away_goals": 1.018,
+        "league_matches_used": 128,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83726,
+          83717,
+          83689,
+          83681,
+          83663,
+          83655,
+          83626,
+          83615
+        ],
+        "away_match_ids": [
+          83747,
+          83741,
+          83719,
+          83705,
+          83685,
+          83671,
+          83650,
+          83635
+        ]
+      },
+      "snapshot_sha256": "d256bd41a315c36a380270b3329a26538599c9e50bc5cc6a06990e0309871c01",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl2-2026-83753",
+      "snapshot": {
+        "match_id": 83753,
+        "league": "bl2",
+        "season": 2026,
+        "home": "FC St. Pauli",
+        "away": "Hertha BSC",
+        "kickoff": "2026-12-19T12:00:00Z",
+        "created_at": "2026-12-11T23:32:09Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.309677,
+          "X": 0.259263,
+          "2": 0.43106
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 128,
+          "draws": 35,
+          "raw_draw_probability": 0.247134,
+          "draw_odds_log_shift": 0.06415
+        },
+        "expected_home_goals": 1.292,
+        "expected_away_goals": 1.567,
+        "league_matches_used": 128,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83729,
+          83710,
+          83691,
+          83686,
+          83664,
+          83648,
+          83627,
+          83608
+        ],
+        "away_match_ids": [
+          83731,
+          83708,
+          83706,
+          83681,
+          83668,
+          83650,
+          83632,
+          83613
+        ]
+      },
+      "snapshot_sha256": "99362d12483ca057d9bdc951b9d9b8e0507b8926b6d1fd0ca8ac0f045d2f652a",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl2-2026-83765",
+      "snapshot": {
+        "match_id": 83765,
+        "league": "bl2",
+        "season": 2026,
+        "home": "Karlsruher SC",
+        "away": "Dynamo Dresden",
+        "kickoff": "2026-12-19T12:00:00Z",
+        "created_at": "2026-12-11T23:32:09Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.461872,
+          "X": 0.281495,
+          "2": 0.256633
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 128,
+          "draws": 35,
+          "raw_draw_probability": 0.268704,
+          "draw_odds_log_shift": 0.06415
+        },
+        "expected_home_goals": 1.416,
+        "expected_away_goals": 0.982,
+        "league_matches_used": 128,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83738,
+          83708,
+          83702,
+          83683,
+          83669,
+          83659,
+          83629,
+          83608
+        ],
+        "away_match_ids": [
+          83741,
+          83710,
+          83698,
+          83684,
+          83665,
+          83658,
+          83630,
+          83622
+        ]
+      },
+      "snapshot_sha256": "04953a62f9ec52142704637e73fe42dbf22291b319c522b1e0b757784b864ef3",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl3-2026-84915",
+      "snapshot": {
+        "match_id": 84915,
+        "league": "bl3",
+        "season": 2026,
+        "home": "TSG 1899 Hoffenheim II",
+        "away": "SV Wehen Wiesbaden",
+        "kickoff": "2026-12-19T13:00:00Z",
+        "created_at": "2026-12-11T23:32:09Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.388384,
+          "X": 0.262192,
+          "2": 0.349424
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 161,
+          "draws": 34,
+          "raw_draw_probability": 0.266832,
+          "draw_odds_log_shift": -0.02385
+        },
+        "expected_home_goals": 1.315,
+        "expected_away_goals": 1.233,
+        "league_matches_used": 161,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          84900,
+          84887,
+          84882,
+          84874,
+          84855,
+          84850,
+          84839,
+          84832
+        ],
+        "away_match_ids": [
+          84904,
+          84889,
+          84881,
+          84868,
+          84859,
+          84849,
+          84838,
+          84829
+        ]
+      },
+      "snapshot_sha256": "048d9d7c97f4a645c72a111467bc6f45b0cc852ed4fc90c1c50e8e459ced58d4",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl3-2026-84917",
+      "snapshot": {
+        "match_id": 84917,
+        "league": "bl3",
+        "season": 2026,
+        "home": "MSV Duisburg",
+        "away": "Alemannia Aachen",
+        "kickoff": "2026-12-19T13:00:00Z",
+        "created_at": "2026-12-11T23:32:09Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.467755,
+          "X": 0.241073,
+          "2": 0.291172
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 161,
+          "draws": 34,
+          "raw_draw_probability": 0.245463,
+          "draw_odds_log_shift": -0.02385
+        },
+        "expected_home_goals": 1.615,
+        "expected_away_goals": 1.223,
+        "league_matches_used": 161,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          84895,
+          84894,
+          84877,
+          84865,
+          84857,
+          84851,
+          84836,
+          84833
+        ],
+        "away_match_ids": [
+          84896,
+          84893,
+          84878,
+          84866,
+          84858,
+          84852,
+          84844,
+          84829
+        ]
+      },
+      "snapshot_sha256": "814f516cb901386f38a2ee5e2ed62bb1ab5976dc4a83eb339756bc700bb79343",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl3-2026-84918",
+      "snapshot": {
+        "match_id": 84918,
+        "league": "bl3",
+        "season": 2026,
+        "home": "Hansa Rostock",
+        "away": "Preußen Münster",
+        "kickoff": "2026-12-19T13:00:00Z",
+        "created_at": "2026-12-11T23:32:09Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.584142,
+          "X": 0.222921,
+          "2": 0.192937
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 161,
+          "draws": 34,
+          "raw_draw_probability": 0.22708,
+          "draw_odds_log_shift": -0.02385
+        },
+        "expected_home_goals": 1.827,
+        "expected_away_goals": 0.945,
+        "league_matches_used": 161,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          84901,
+          84888,
+          84877,
+          84867,
+          84860,
+          84848,
+          84844,
+          84825
+        ],
+        "away_match_ids": [
+          84898,
+          84886,
+          84882,
+          84865,
+          84858,
+          84846,
+          84842,
+          84826
+        ]
+      },
+      "snapshot_sha256": "ad88b8f5a4029bb5875adaee63ee4933f52fe228be2b67dbc3a043d53749d705",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl3-2026-84921",
+      "snapshot": {
+        "match_id": 84921,
+        "league": "bl3",
+        "season": 2026,
+        "home": "Jahn Regensburg",
+        "away": "Fortuna Köln",
+        "kickoff": "2026-12-19T13:00:00Z",
+        "created_at": "2026-12-11T23:32:09Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.577183,
+          "X": 0.233186,
+          "2": 0.189631
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 161,
+          "draws": 34,
+          "raw_draw_probability": 0.237478,
+          "draw_odds_log_shift": -0.02385
+        },
+        "expected_home_goals": 1.715,
+        "expected_away_goals": 0.869,
+        "league_matches_used": 161,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          84898,
+          84892,
+          84879,
+          84873,
+          84860,
+          84847,
+          84838,
+          84828
+        ],
+        "away_match_ids": [
+          84901,
+          84891,
+          84884,
+          84869,
+          84863,
+          84846,
+          84840,
+          84827
+        ]
+      },
+      "snapshot_sha256": "2d51d2fe268411daba12d04e64a648ee8ba8c6daa961c2e2ba5600c5149ab97b",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl3-2026-84924",
+      "snapshot": {
+        "match_id": 84924,
+        "league": "bl3",
+        "season": 2026,
+        "home": "Würzburger Kickers",
+        "away": "SG Sonnenhof Großaspach",
+        "kickoff": "2026-12-19T13:00:00Z",
+        "created_at": "2026-12-11T23:32:09Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.458621,
+          "X": 0.209785,
+          "2": 0.331594
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 161,
+          "draws": 34,
+          "raw_draw_probability": 0.213766,
+          "draw_odds_log_shift": -0.02385
+        },
+        "expected_home_goals": 2.005,
+        "expected_away_goals": 1.688,
+        "league_matches_used": 161,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          84903,
+          84885,
+          84879,
+          84874,
+          84863,
+          84854,
+          84843,
+          84834
+        ],
+        "away_match_ids": [
+          84899,
+          84894,
+          84876,
+          84867,
+          84864,
+          84849,
+          84842,
+          84831
+        ]
+      },
+      "snapshot_sha256": "7e9f331210ffe5e057610eed9c1b0fd27eb9fd7b29ec47232fbc3bf6327078b6",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl1-2026-83275",
+      "snapshot": {
+        "match_id": 83275,
+        "league": "bl1",
+        "season": 2026,
+        "home": "Bayer 04 Leverkusen",
+        "away": "Eintracht Frankfurt",
+        "kickoff": "2026-12-19T14:30:00Z",
+        "created_at": "2026-12-11T23:32:09Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.62942,
+          "X": 0.188211,
+          "2": 0.182369
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 109,
+          "draws": 24,
+          "raw_draw_probability": 0.182387,
+          "draw_odds_log_shift": 0.038582
+        },
+        "expected_home_goals": 2.462,
+        "expected_away_goals": 1.277,
+        "league_matches_used": 109,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83257,
+          83246,
+          83238,
+          83235,
+          83220,
+          83213,
+          83202,
+          83197
+        ],
+        "away_match_ids": [
+          83259,
+          83247,
+          83239,
+          83236,
+          83221,
+          83210,
+          83203,
+          83193
+        ]
+      },
+      "snapshot_sha256": "acdaa9003c69446d7ca7922032ae513f1bfb76e258bc825241b839c54412c23c",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl1-2026-83277",
+      "snapshot": {
+        "match_id": 83277,
+        "league": "bl1",
+        "season": 2026,
+        "home": "FC Augsburg",
+        "away": "SC Paderborn 07",
+        "kickoff": "2026-12-19T14:30:00Z",
+        "created_at": "2026-12-11T23:32:09Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.586205,
+          "X": 0.222571,
+          "2": 0.191224
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 109,
+          "draws": 24,
+          "raw_draw_probability": 0.215966,
+          "draw_odds_log_shift": 0.038582
+        },
+        "expected_home_goals": 1.961,
+        "expected_away_goals": 1.025,
+        "league_matches_used": 109,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83260,
+          83248,
+          83240,
+          83229,
+          83222,
+          83215,
+          83209,
+          83196
+        ],
+        "away_match_ids": [
+          83255,
+          83254,
+          83238,
+          83236,
+          83224,
+          83218,
+          83207,
+          83200
+        ]
+      },
+      "snapshot_sha256": "13c0f92272c4efd896c3e637fd35e9e2b419232f13748a6f6cca173bb26f5592",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl1-2026-83278",
+      "snapshot": {
+        "match_id": 83278,
+        "league": "bl1",
+        "season": 2026,
+        "home": "1. FSV Mainz 05",
+        "away": "1. FC Köln",
+        "kickoff": "2026-12-19T14:30:00Z",
+        "created_at": "2026-12-11T23:32:09Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.466579,
+          "X": 0.247289,
+          "2": 0.286132
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 109,
+          "draws": 24,
+          "raw_draw_probability": 0.240178,
+          "draw_odds_log_shift": 0.038582
+        },
+        "expected_home_goals": 1.676,
+        "expected_away_goals": 1.263,
+        "league_matches_used": 109,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83256,
+          83250,
+          83240,
+          83233,
+          83227,
+          83216,
+          83208,
+          83197
+        ],
+        "away_match_ids": [
+          83260,
+          83252,
+          83237,
+          83235,
+          83223,
+          83217,
+          83203,
+          83199
+        ]
+      },
+      "snapshot_sha256": "aaec4063b4266eb56955cc2d12b020028665b71f84683c92348e3504edb6dd79",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl1-2026-83281",
+      "snapshot": {
+        "match_id": 83281,
+        "league": "bl1",
+        "season": 2026,
+        "home": "SV 07 Elversberg",
+        "away": "Hamburger SV",
+        "kickoff": "2026-12-19T14:30:00Z",
+        "created_at": "2026-12-11T23:32:09Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.625506,
+          "X": 0.191547,
+          "2": 0.182947
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 109,
+          "draws": 24,
+          "raw_draw_probability": 0.185643,
+          "draw_odds_log_shift": 0.038582
+        },
+        "expected_home_goals": 2.403,
+        "expected_away_goals": 1.244,
+        "league_matches_used": 109,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83263,
+          83252,
+          83245,
+          83228,
+          83227,
+          83211,
+          83209,
+          83198
+        ],
+        "away_match_ids": [
+          83269,
+          83261,
+          83251,
+          83243,
+          83234,
+          83221,
+          83218,
+          83206
+        ]
+      },
+      "snapshot_sha256": "c6efe01b3dd438e64cfe584eef3d73bab4e9e557c638e6d5685cfe8b0fcc46b1",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl3-2026-84923",
+      "snapshot": {
+        "match_id": 84923,
+        "league": "bl3",
+        "season": 2026,
+        "home": "SV Meppen",
+        "away": "FC Ingolstadt 04",
+        "kickoff": "2026-12-19T15:30:00Z",
+        "created_at": "2026-12-11T23:32:09Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.548584,
+          "X": 0.229272,
+          "2": 0.222144
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 161,
+          "draws": 34,
+          "raw_draw_probability": 0.233513,
+          "draw_odds_log_shift": -0.02385
+        },
+        "expected_home_goals": 1.773,
+        "expected_away_goals": 1.04,
+        "league_matches_used": 161,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          84902,
+          84889,
+          84884,
+          84873,
+          84856,
+          84854,
+          84841,
+          84825
+        ],
+        "away_match_ids": [
+          84897,
+          84892,
+          84880,
+          84871,
+          84862,
+          84851,
+          84837,
+          84830
+        ]
+      },
+      "snapshot_sha256": "30b7b4e79dc3735b747cc5051111193626e7ce839f2d267d9397dfe588888bdf",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl1-2026-83274",
+      "snapshot": {
+        "match_id": 83274,
+        "league": "bl1",
+        "season": 2026,
+        "home": "RB Leipzig",
+        "away": "Borussia Dortmund",
+        "kickoff": "2026-12-19T17:30:00Z",
+        "created_at": "2026-12-11T23:32:09Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.516196,
+          "X": 0.233421,
+          "2": 0.250383
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 109,
+          "draws": 24,
+          "raw_draw_probability": 0.226589,
+          "draw_odds_log_shift": 0.038582
+        },
+        "expected_home_goals": 1.861,
+        "expected_away_goals": 1.233,
+        "league_matches_used": 109,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83256,
+          83249,
+          83241,
+          83229,
+          83226,
+          83211,
+          83201,
+          83193
+        ],
+        "away_match_ids": [
+          83262,
+          83246,
+          83242,
+          83228,
+          83219,
+          83210,
+          83204,
+          83192
+        ]
+      },
+      "snapshot_sha256": "c7a44a8a756692499004aeaf72ad5a499900bfbd58ac034f143b799455c24057",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl2-2026-83762",
+      "snapshot": {
+        "match_id": 83762,
+        "league": "bl2",
+        "season": 2026,
+        "home": "VfL Bochum",
+        "away": "1. FC Magdeburg",
+        "kickoff": "2026-12-19T19:30:00Z",
+        "created_at": "2026-12-11T23:32:09Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.376044,
+          "X": 0.272095,
+          "2": 0.351861
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 128,
+          "draws": 35,
+          "raw_draw_probability": 0.259576,
+          "draw_odds_log_shift": 0.06415
+        },
+        "expected_home_goals": 1.363,
+        "expected_away_goals": 1.31,
+        "league_matches_used": 128,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83735,
+          83709,
+          83691,
+          83683,
+          83674,
+          83655,
+          83628,
+          83616
+        ],
+        "away_match_ids": [
+          83748,
+          83726,
+          83715,
+          83705,
+          83686,
+          83667,
+          83659,
+          83630
+        ]
+      },
+      "snapshot_sha256": "a06c770b809c56c6571efea68fae60e6cb36576d64496eef7af8d0bf63789f04",
       "settlement": {
         "state": "pending",
         "score": null,
