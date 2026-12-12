@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T23:32:09Z",
+  "updated_at": "2026-12-12T14:49:18Z",
   "forecasts": [
     {
       "id": "bl2-2026-83678",
@@ -8203,6 +8203,291 @@
         ]
       },
       "snapshot_sha256": "a06c770b809c56c6571efea68fae60e6cb36576d64496eef7af8d0bf63789f04",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl2-2026-83755",
+      "snapshot": {
+        "match_id": 83755,
+        "league": "bl2",
+        "season": 2026,
+        "home": "1. FC Heidenheim 1846",
+        "away": "Eintracht Braunschweig",
+        "kickoff": "2026-12-20T12:30:00Z",
+        "created_at": "2026-12-12T14:49:18Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.49847,
+          "X": 0.264202,
+          "2": 0.237328
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 128,
+          "draws": 35,
+          "raw_draw_probability": 0.251922,
+          "draw_odds_log_shift": 0.06415
+        },
+        "expected_home_goals": 1.58,
+        "expected_away_goals": 1.007,
+        "league_matches_used": 128,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83729,
+          83707,
+          83697,
+          83678,
+          83669,
+          83645,
+          83626,
+          83609
+        ],
+        "away_match_ids": [
+          83732,
+          83717,
+          83699,
+          83687,
+          83671,
+          83660,
+          83639,
+          83620
+        ]
+      },
+      "snapshot_sha256": "a85ddc4c8fd6b8fbdb3b502f4b5546759709148af4d154ee0d488d2eef86ea22",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl2-2026-83756",
+      "snapshot": {
+        "match_id": 83756,
+        "league": "bl2",
+        "season": 2026,
+        "home": "Hannover 96",
+        "away": "1. FC Kaiserslautern",
+        "kickoff": "2026-12-20T12:30:00Z",
+        "created_at": "2026-12-12T14:49:18Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.477539,
+          "X": 0.247414,
+          "2": 0.275047
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 128,
+          "draws": 35,
+          "raw_draw_probability": 0.235664,
+          "draw_odds_log_shift": 0.06415
+        },
+        "expected_home_goals": 1.737,
+        "expected_away_goals": 1.265,
+        "league_matches_used": 128,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83731,
+          83722,
+          83694,
+          83678,
+          83665,
+          83660,
+          83627,
+          83617
+        ],
+        "away_match_ids": [
+          83747,
+          83733,
+          83712,
+          83698,
+          83688,
+          83668,
+          83652,
+          83628
+        ]
+      },
+      "snapshot_sha256": "28584d925ff2253adae4a3ca5850ab9998ab44d7b012fa7a960bbd118acd875c",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl2-2026-83757",
+      "snapshot": {
+        "match_id": 83757,
+        "league": "bl2",
+        "season": 2026,
+        "home": "SV Darmstadt 98",
+        "away": "SpVgg Greuther Fürth",
+        "kickoff": "2026-12-20T12:30:00Z",
+        "created_at": "2026-12-12T14:49:18Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.600293,
+          "X": 0.234459,
+          "2": 0.165248
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 128,
+          "draws": 35,
+          "raw_draw_probability": 0.223142,
+          "draw_odds_log_shift": 0.06415
+        },
+        "expected_home_goals": 1.843,
+        "expected_away_goals": 0.846,
+        "league_matches_used": 128,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83732,
+          83709,
+          83697,
+          83682,
+          83667,
+          83648,
+          83629,
+          83611
+        ],
+        "away_match_ids": [
+          83733,
+          83719,
+          83694,
+          83684,
+          83673,
+          83661,
+          83639,
+          83613
+        ]
+      },
+      "snapshot_sha256": "19aa77be620209ee0e3e58db410d2b05d9d5fe0c94f496464216f418e05aceb8",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl3-2026-84922",
+      "snapshot": {
+        "match_id": 84922,
+        "league": "bl3",
+        "season": 2026,
+        "home": "VfB Stuttgart II",
+        "away": "1. FC Saarbrücken",
+        "kickoff": "2026-12-20T12:30:00Z",
+        "created_at": "2026-12-12T14:49:18Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.493441,
+          "X": 0.201095,
+          "2": 0.305464
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 161,
+          "draws": 34,
+          "raw_draw_probability": 0.204954,
+          "draw_odds_log_shift": -0.02385
+        },
+        "expected_home_goals": 2.184,
+        "expected_away_goals": 1.702,
+        "league_matches_used": 161,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          84899,
+          84890,
+          84880,
+          84872,
+          84857,
+          84852,
+          84840,
+          84832
+        ],
+        "away_match_ids": [
+          84900,
+          84893,
+          84881,
+          84870,
+          84861,
+          84853,
+          84835,
+          84833
+        ]
+      },
+      "snapshot_sha256": "a50d43c4c00255b965e823a08b2842d9136781093a77eefbeff478f5fa013bae",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl1-2026-83276",
+      "snapshot": {
+        "match_id": 83276,
+        "league": "bl1",
+        "season": 2026,
+        "home": "SC Freiburg",
+        "away": "VfB Stuttgart",
+        "kickoff": "2026-12-20T14:30:00Z",
+        "created_at": "2026-12-12T14:49:18Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.473519,
+          "X": 0.236493,
+          "2": 0.289988
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 109,
+          "draws": 24,
+          "raw_draw_probability": 0.229597,
+          "draw_odds_log_shift": 0.038582
+        },
+        "expected_home_goals": 1.805,
+        "expected_away_goals": 1.37,
+        "league_matches_used": 109,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83258,
+          83249,
+          83245,
+          83232,
+          83222,
+          83214,
+          83202,
+          83195
+        ],
+        "away_match_ids": [
+          83263,
+          83247,
+          83244,
+          83230,
+          83220,
+          83212,
+          83206,
+          83200
+        ]
+      },
+      "snapshot_sha256": "ee64a602630e3025ed007f78f756e3f35e0941deda5b674805826ee88e372925",
       "settlement": {
         "state": "pending",
         "score": null,
