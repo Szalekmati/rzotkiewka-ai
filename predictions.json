@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T06:26:19Z",
+  "updated_at": "2026-12-13T23:48:25Z",
   "forecasts": [
     {
       "id": "bl2-2026-83678",
@@ -6710,10 +6710,13 @@
       },
       "snapshot_sha256": "c1f5a09a85a84f440fed983bb655313306f59a95842095cb242b8e2718ce6564",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          4,
+          2
+        ],
+        "outcome": "1",
+        "graded_at": "2026-12-13T23:48:25Z"
       }
     },
     {
@@ -6767,10 +6770,13 @@
       },
       "snapshot_sha256": "16c809d7b17e39ace20bbd4b7bf6ea7c31903e780539487ea9464bcb63833473",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          0,
+          2
+        ],
+        "outcome": "2",
+        "graded_at": "2026-12-13T23:48:25Z"
       }
     },
     {
@@ -6824,10 +6830,13 @@
       },
       "snapshot_sha256": "25960d236b67c10231706dcb4006c8039c6bb1d5bc584d23c4de1cdbbabcfbe7",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          0,
+          0
+        ],
+        "outcome": "X",
+        "graded_at": "2026-12-13T23:48:25Z"
       }
     },
     {
@@ -6881,10 +6890,13 @@
       },
       "snapshot_sha256": "11733943a81b5ee82a1a0ca2122255219787437ec327e387909cf904adf8e2fc",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          0,
+          1
+        ],
+        "outcome": "2",
+        "graded_at": "2026-12-13T23:48:25Z"
       }
     },
     {
@@ -6938,10 +6950,13 @@
       },
       "snapshot_sha256": "b0e8261c3631d0a30c4d7dc4403740ccbb215f4842d6cbe3fd1ea61789829be4",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          1,
+          4
+        ],
+        "outcome": "2",
+        "graded_at": "2026-12-13T23:48:25Z"
       }
     },
     {
@@ -6995,10 +7010,13 @@
       },
       "snapshot_sha256": "52e82329cd13884067b06d29950a6d36a39600ab4820a898b3110efb614da25d",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          2,
+          0
+        ],
+        "outcome": "1",
+        "graded_at": "2026-12-13T23:48:25Z"
       }
     },
     {
@@ -7052,10 +7070,13 @@
       },
       "snapshot_sha256": "6232286ac909624827a5ba9aba9e0826103dcac6d771528236b720cfcb6a4e43",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          3,
+          1
+        ],
+        "outcome": "1",
+        "graded_at": "2026-12-13T23:48:25Z"
       }
     },
     {
@@ -7109,10 +7130,13 @@
       },
       "snapshot_sha256": "745fdc4ef014b4bb0f198f7ac3863a14ceaf7857328ab1b62f6a1d5edeaf4406",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          0,
+          3
+        ],
+        "outcome": "2",
+        "graded_at": "2026-12-13T23:48:25Z"
       }
     },
     {
@@ -7166,10 +7190,13 @@
       },
       "snapshot_sha256": "11ea14a0429ff4de441014acc7f56d9bb10f859405411fd62e80f534e782f5e6",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          1,
+          1
+        ],
+        "outcome": "X",
+        "graded_at": "2026-12-13T23:48:25Z"
       }
     },
     {
