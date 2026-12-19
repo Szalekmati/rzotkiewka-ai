@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-19T17:05:59Z",
+  "updated_at": "2026-12-19T21:19:11Z",
   "forecasts": [
     {
       "id": "bl2-2026-83678",
@@ -7970,10 +7970,13 @@
       },
       "snapshot_sha256": "acdaa9003c69446d7ca7922032ae513f1bfb76e258bc825241b839c54412c23c",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          4,
+          1
+        ],
+        "outcome": "1",
+        "graded_at": "2026-12-19T21:19:11Z"
       }
     },
     {
@@ -8027,10 +8030,13 @@
       },
       "snapshot_sha256": "13c0f92272c4efd896c3e637fd35e9e2b419232f13748a6f6cca173bb26f5592",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          3,
+          2
+        ],
+        "outcome": "1",
+        "graded_at": "2026-12-19T21:19:11Z"
       }
     },
     {
@@ -8084,10 +8090,13 @@
       },
       "snapshot_sha256": "aaec4063b4266eb56955cc2d12b020028665b71f84683c92348e3504edb6dd79",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          2,
+          2
+        ],
+        "outcome": "X",
+        "graded_at": "2026-12-19T21:19:11Z"
       }
     },
     {
@@ -8141,10 +8150,13 @@
       },
       "snapshot_sha256": "c6efe01b3dd438e64cfe584eef3d73bab4e9e557c638e6d5685cfe8b0fcc46b1",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          1,
+          1
+        ],
+        "outcome": "X",
+        "graded_at": "2026-12-19T21:19:11Z"
       }
     },
     {
@@ -8198,10 +8210,13 @@
       },
       "snapshot_sha256": "30b7b4e79dc3735b747cc5051111193626e7ce839f2d267d9397dfe588888bdf",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          0,
+          2
+        ],
+        "outcome": "2",
+        "graded_at": "2026-12-19T21:19:11Z"
       }
     },
     {
@@ -8255,10 +8270,13 @@
       },
       "snapshot_sha256": "c7a44a8a756692499004aeaf72ad5a499900bfbd58ac034f143b799455c24057",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          2,
+          0
+        ],
+        "outcome": "1",
+        "graded_at": "2026-12-19T21:19:11Z"
       }
     },
     {
