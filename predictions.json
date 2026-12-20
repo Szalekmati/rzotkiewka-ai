@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-19T21:19:11Z",
+  "updated_at": "2026-12-20T00:58:34Z",
   "forecasts": [
     {
       "id": "bl2-2026-83678",
@@ -8330,10 +8330,13 @@
       },
       "snapshot_sha256": "a06c770b809c56c6571efea68fae60e6cb36576d64496eef7af8d0bf63789f04",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          2,
+          3
+        ],
+        "outcome": "2",
+        "graded_at": "2026-12-20T00:58:34Z"
       }
     },
     {
