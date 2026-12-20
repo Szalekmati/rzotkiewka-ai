@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T20:05:46Z",
+  "updated_at": "2026-12-20T23:34:46Z",
   "forecasts": [
     {
       "id": "bl2-2026-83678",
@@ -8810,10 +8810,13 @@
       },
       "snapshot_sha256": "afc7dcb1db7a54f902373857322d34b186937087e9c030efcd78a51de2544363",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          2,
+          1
+        ],
+        "outcome": "1",
+        "graded_at": "2026-12-20T23:34:46Z"
       }
     },
     {
@@ -8867,10 +8870,13 @@
       },
       "snapshot_sha256": "249c058c304589980a998712d3c3e60c85fd3fbc470b0bdbfe05e0c8b05eb9d8",
       "settlement": {
-        "state": "pending",
-        "score": null,
-        "outcome": null,
-        "graded_at": null
+        "state": "graded",
+        "score": [
+          2,
+          1
+        ],
+        "outcome": "1",
+        "graded_at": "2026-12-20T23:34:46Z"
       }
     }
   ]
