@@ -1,6 +1,6 @@
 # RZOTKIEWKA — test przedmeczowy 2.1 / 2.2 LAB
 
-Ostatnia obserwacja UTC: 2026-12-19T21:38:05.359400Z
+Ostatnia obserwacja UTC: 2026-12-20T00:58:59.439889Z
 
 Prognozy: 162–168 godzin przed meczem. Pierwszy zapis jest niezmienny.
 Ten protokół różni się od retrospektywnego testu dokładnie 168 h przed meczem.
@@ -9,12 +9,12 @@ Zapisane pary prognoz: 125.
 
 | Liga | Model | Rozliczone | Trafność | Brier ↓ | Log loss ↓ |
 |---|---|---:|---:|---:|---:|
-| Razem | v21 | 122 | 51.64% | 0.61705 | 1.02915 |
-| Razem | v22_lab | 122 | 51.64% | 0.61561 | 1.02654 |
+| Razem | v21 | 123 | 51.22% | 0.61698 | 1.02895 |
+| Razem | v22_lab | 123 | 51.22% | 0.61588 | 1.02687 |
 | bl1 | v21 | 37 | 45.95% | 0.65894 | 1.08809 |
 | bl1 | v22_lab | 37 | 45.95% | 0.65538 | 1.08210 |
-| bl2 | v21 | 39 | 48.72% | 0.61909 | 1.03021 |
-| bl2 | v22_lab | 39 | 48.72% | 0.61856 | 1.02853 |
+| bl2 | v21 | 40 | 47.50% | 0.61883 | 1.02958 |
+| bl2 | v22_lab | 40 | 47.50% | 0.61929 | 1.02948 |
 | bl3 | v21 | 46 | 58.70% | 0.58162 | 0.98084 |
 | bl3 | v22_lab | 46 | 58.70% | 0.58113 | 0.98017 |
 
