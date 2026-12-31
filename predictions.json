@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T23:34:46Z",
+  "updated_at": "2026-12-31T23:37:21Z",
   "forecasts": [
     {
       "id": "bl2-2026-83678",
@@ -8877,6 +8877,63 @@
         ],
         "outcome": "1",
         "graded_at": "2026-12-20T23:34:46Z"
+      }
+    },
+    {
+      "id": "bl1-2026-83282",
+      "snapshot": {
+        "match_id": 83282,
+        "league": "bl1",
+        "season": 2026,
+        "home": "Borussia Dortmund",
+        "away": "1. FSV Mainz 05",
+        "kickoff": "2027-01-08T19:30:00Z",
+        "created_at": "2026-12-31T23:37:21Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.569733,
+          "X": 0.203347,
+          "2": 0.22692
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 126,
+          "draws": 27,
+          "raw_draw_probability": 0.198847,
+          "draw_odds_log_shift": 0.028013
+        },
+        "expected_home_goals": 2.263,
+        "expected_away_goals": 1.384,
+        "league_matches_used": 126,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83274,
+          83264,
+          83262,
+          83246,
+          83242,
+          83228,
+          83219,
+          83210
+        ],
+        "away_match_ids": [
+          83278,
+          83267,
+          83256,
+          83250,
+          83240,
+          83233,
+          83227,
+          83216
+        ]
+      },
+      "snapshot_sha256": "d460c4ccb518e9dcdc22450e31b9b1f90e291c4011fae9c1627de07aaac6895d",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
       }
     }
   ]
