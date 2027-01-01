@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T23:37:21Z",
+  "updated_at": "2027-01-01T16:42:45Z",
   "forecasts": [
     {
       "id": "bl2-2026-83678",
@@ -8929,6 +8929,291 @@
         ]
       },
       "snapshot_sha256": "d460c4ccb518e9dcdc22450e31b9b1f90e291c4011fae9c1627de07aaac6895d",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl1-2026-83283",
+      "snapshot": {
+        "match_id": 83283,
+        "league": "bl1",
+        "season": 2026,
+        "home": "VfB Stuttgart",
+        "away": "FC Augsburg",
+        "kickoff": "2027-01-09T14:30:00Z",
+        "created_at": "2027-01-01T16:42:45Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.473876,
+          "X": 0.209092,
+          "2": 0.317032
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 126,
+          "draws": 27,
+          "raw_draw_probability": 0.204497,
+          "draw_odds_log_shift": 0.028013
+        },
+        "expected_home_goals": 2.182,
+        "expected_away_goals": 1.773,
+        "league_matches_used": 126,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83276,
+          83265,
+          83263,
+          83247,
+          83244,
+          83230,
+          83220,
+          83212
+        ],
+        "away_match_ids": [
+          83277,
+          83264,
+          83260,
+          83248,
+          83240,
+          83229,
+          83222,
+          83215
+        ]
+      },
+      "snapshot_sha256": "544772b54609d0d118ee758fdddb10b921e5ff41c747bc5699877ceb01007992",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl1-2026-83284",
+      "snapshot": {
+        "match_id": 83284,
+        "league": "bl1",
+        "season": 2026,
+        "home": "TSG Hoffenheim",
+        "away": "SV 07 Elversberg",
+        "kickoff": "2027-01-09T14:30:00Z",
+        "created_at": "2027-01-01T16:42:45Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.5658,
+          "X": 0.20125,
+          "2": 0.23295
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 126,
+          "draws": 27,
+          "raw_draw_probability": 0.196785,
+          "draw_odds_log_shift": 0.028013
+        },
+        "expected_home_goals": 2.308,
+        "expected_away_goals": 1.444,
+        "league_matches_used": 126,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83279,
+          83266,
+          83258,
+          83248,
+          83239,
+          83231,
+          83225,
+          83213
+        ],
+        "away_match_ids": [
+          83281,
+          83272,
+          83263,
+          83252,
+          83245,
+          83228,
+          83227,
+          83211
+        ]
+      },
+      "snapshot_sha256": "0eb1f1bea80588f111f5bcf17695f8f82d1b646fea48421d7c37c7a8143312f5",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl1-2026-83285",
+      "snapshot": {
+        "match_id": 83285,
+        "league": "bl1",
+        "season": 2026,
+        "home": "Eintracht Frankfurt",
+        "away": "FC Schalke 04",
+        "kickoff": "2027-01-09T14:30:00Z",
+        "created_at": "2027-01-01T16:42:45Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.616893,
+          "X": 0.200046,
+          "2": 0.183061
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 126,
+          "draws": 27,
+          "raw_draw_probability": 0.195601,
+          "draw_odds_log_shift": 0.028013
+        },
+        "expected_home_goals": 2.234,
+        "expected_away_goals": 1.142,
+        "league_matches_used": 126,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83275,
+          83268,
+          83259,
+          83247,
+          83239,
+          83236,
+          83221,
+          83210
+        ],
+        "away_match_ids": [
+          83280,
+          83269,
+          83262,
+          83254,
+          83244,
+          83231,
+          83226,
+          83217
+        ]
+      },
+      "snapshot_sha256": "1798f9e48e3616d063cfb06bb3839511da1d74ad155f55c6aff43bb89d2c5df4",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl1-2026-83288",
+      "snapshot": {
+        "match_id": 83288,
+        "league": "bl1",
+        "season": 2026,
+        "home": "1. FC Köln",
+        "away": "SC Freiburg",
+        "kickoff": "2027-01-09T14:30:00Z",
+        "created_at": "2027-01-01T16:42:45Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.453155,
+          "X": 0.242563,
+          "2": 0.304282
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 126,
+          "draws": 27,
+          "raw_draw_probability": 0.237454,
+          "draw_odds_log_shift": 0.028013
+        },
+        "expected_home_goals": 1.691,
+        "expected_away_goals": 1.347,
+        "league_matches_used": 126,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83278,
+          83270,
+          83260,
+          83252,
+          83237,
+          83235,
+          83223,
+          83217
+        ],
+        "away_match_ids": [
+          83276,
+          83267,
+          83258,
+          83249,
+          83245,
+          83232,
+          83222,
+          83214
+        ]
+      },
+      "snapshot_sha256": "b468302864299cd53eac7a2e07aa67ba5bf3bf0f75c8dc4ca4cb32ec908f3b2a",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl1-2026-83290",
+      "snapshot": {
+        "match_id": 83290,
+        "league": "bl1",
+        "season": 2026,
+        "home": "SC Paderborn 07",
+        "away": "RB Leipzig",
+        "kickoff": "2027-01-09T14:30:00Z",
+        "created_at": "2027-01-01T16:42:45Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.453597,
+          "X": 0.204749,
+          "2": 0.341654
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 126,
+          "draws": 27,
+          "raw_draw_probability": 0.200225,
+          "draw_odds_log_shift": 0.028013
+        },
+        "expected_home_goals": 2.239,
+        "expected_away_goals": 1.941,
+        "league_matches_used": 126,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83277,
+          83272,
+          83255,
+          83254,
+          83238,
+          83236,
+          83224,
+          83218
+        ],
+        "away_match_ids": [
+          83274,
+          83270,
+          83256,
+          83249,
+          83241,
+          83229,
+          83226,
+          83211
+        ]
+      },
+      "snapshot_sha256": "1cce4ebe8120ceafbce80778174cfdea702c76e5d2e8cb93a0903790331f2c16",
       "settlement": {
         "state": "pending",
         "score": null,
