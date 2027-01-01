@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T16:42:45Z",
+  "updated_at": "2027-01-01T23:39:03Z",
   "forecasts": [
     {
       "id": "bl2-2026-83678",
@@ -9214,6 +9214,63 @@
         ]
       },
       "snapshot_sha256": "1cce4ebe8120ceafbce80778174cfdea702c76e5d2e8cb93a0903790331f2c16",
+      "settlement": {
+        "state": "pending",
+        "score": null,
+        "outcome": null,
+        "graded_at": null
+      }
+    },
+    {
+      "id": "bl1-2026-83286",
+      "snapshot": {
+        "match_id": 83286,
+        "league": "bl1",
+        "season": 2026,
+        "home": "Borussia Mönchengladbach",
+        "away": "FC Bayern München",
+        "kickoff": "2027-01-09T17:30:00Z",
+        "created_at": "2027-01-01T23:39:03Z",
+        "model_version": "2.1.0",
+        "probabilities": {
+          "1": 0.374127,
+          "X": 0.263429,
+          "2": 0.362444
+        },
+        "calibration": {
+          "method": "smoothed_league_draw_logodds_v1",
+          "games": 126,
+          "draws": 27,
+          "raw_draw_probability": 0.25803,
+          "draw_odds_log_shift": 0.028013
+        },
+        "expected_home_goals": 1.364,
+        "expected_away_goals": 1.338,
+        "league_matches_used": 126,
+        "home_matches_used": 8,
+        "away_matches_used": 8,
+        "home_match_ids": [
+          83280,
+          83268,
+          83257,
+          83253,
+          83242,
+          83234,
+          83224,
+          83212
+        ],
+        "away_match_ids": [
+          83273,
+          83266,
+          83255,
+          83251,
+          83237,
+          83233,
+          83219,
+          83214
+        ]
+      },
+      "snapshot_sha256": "b1c7928c5d7396fb735e5d69bb2ad733323ebe212efceffcd5e0073d754fe3a1",
       "settlement": {
         "state": "pending",
         "score": null,
